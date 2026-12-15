@@ -1,0 +1,7 @@
+{
+  "appId": "in.sahiraah.app",
+  "appName": "SahiRaah",
+  "webDir": "www",
+  "server": { "androidScheme": "https", "cleartext": true },
+  "android": { "allowMixedContent": true }
+}

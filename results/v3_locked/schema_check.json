@@ -1,0 +1,246 @@
+{
+ "test": {
+  "2019": {
+   "missing_required": [],
+   "labels": {
+    "ADMIT": {
+     "-9": "Blank",
+     "-8": "Unknown (data not available)",
+     "-7": "Not applicable",
+     "1": "Critical care unit",
+     "2": "Stepdown unit",
+     "3": "Operating room",
+     "4": "Mental health or detox unit",
+     "5": "Cardiac catheterization lab",
+     "6": "Other bed/unit"
+    },
+    "IMMEDR": {
+     "-9": "Blank",
+     "-8": "Unknown",
+     "0": "No triage for this visit but ESA does conduct triage",
+     "1": "Immediate",
+     "2": "Emergent",
+     "3": "Urgent",
+     "4": "Semi-urgent",
+     "5": "Nonurgent",
+     "7": "Visit occurred in ESA that does not conduct nursing triage"
+    },
+    "HDSTAT": {
+     "-9": "Blank",
+     "-8": "Unknown (data not available)",
+     "-7": "Not applicable",
+     "1": "Alive",
+     "2": "Dead"
+    },
+    "ARREMS": {
+     "-9": "Blank",
+     "-8": "Unknown",
+     "1": "Yes",
+     "2": "No"
+    },
+    "DIEDED": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "ENDOINT": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "CPR": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "ADMITHOS": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "SEX": {
+     "1": "Female",
+     "2": "Male"
+    }
+   }
+  },
+  "2020": {
+   "missing_required": [],
+   "labels": {
+    "ADMIT": {
+     "-9": "Blank",
+     "-8": "Unknown (data not available)",
+     "-7": "Not applicable",
+     "1": "Critical care unit",
+     "2": "Stepdown unit",
+     "3": "Operating room",
+     "4": "Mental health or detox unit",
+     "5": "Cardiac catheterization lab",
+     "6": "Other bed/unit"
+    },
+    "IMMEDR": {
+     "-9": "Blank",
+     "-8": "Unknown",
+     "0": "No triage for this visit but ESA does conduct triage",
+     "1": "Immediate",
+     "2": "Emergent",
+     "3": "Urgent",
+     "4": "Semi-urgent",
+     "5": "Nonurgent",
+     "7": "Visit occurred in ESA that does not conduct nursing triage"
+    },
+    "HDSTAT": {
+     "-9": "Blank",
+     "-8": "Unknown (data not available)",
+     "-7": "Not applicable",
+     "1": "Alive",
+     "2": "Dead"
+    },
+    "ARREMS": {
+     "-9": "Blank",
+     "-8": "Unknown",
+     "1": "Yes",
+     "2": "No"
+    },
+    "DIEDED": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "ENDOINT": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "CPR": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "ADMITHOS": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "SEX": {
+     "1": "Female",
+     "2": "Male"
+    }
+   }
+  },
+  "2021": {
+   "missing_required": [],
+   "labels": {
+    "ADMIT": {
+     "-9": "Blank",
+     "-8": "Unknown (data not available)",
+     "-7": "Not applicable",
+     "1": "Critical care unit",
+     "2": "Stepdown unit",
+     "3": "Operating room",
+     "4": "Mental health or detox unit",
+     "5": "Cardiac catheterization lab",
+     "6": "Other bed/unit"
+    },
+    "IMMEDR": {
+     "-9": "Blank",
+     "-8": "Unknown",
+     "0": "No triage for this visit but ESA does conduct triage",
+     "1": "Immediate",
+     "2": "Emergent",
+     "3": "Urgent",
+     "4": "Semi-urgent",
+     "5": "Nonurgent",
+     "7": "Visit occurred in ESA that does not conduct nursing triage"
+    },
+    "HDSTAT": {
+     "-9": "Blank",
+     "-8": "Unknown (data not available)",
+     "-7": "Not applicable",
+     "1": "Alive",
+     "2": "Dead"
+    },
+    "ARREMS": {
+     "-9": "Blank",
+     "-8": "Unknown",
+     "1": "Yes",
+     "2": "No"
+    },
+    "DIEDED": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "ENDOINT": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "CPR": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "ADMITHOS": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "SEX": {
+     "1": "Female",
+     "2": "Male"
+    }
+   }
+  },
+  "2022": {
+   "missing_required": [],
+   "labels": {
+    "ADMIT": {
+     "-9": "Blank",
+     "-8": "Unknown (data not available)",
+     "-7": "Not applicable",
+     "1": "Critical care unit",
+     "2": "Stepdown unit",
+     "3": "Operating room",
+     "4": "Mental health or detox unit",
+     "5": "Cardiac catheterization lab",
+     "6": "Other bed/unit"
+    },
+    "IMMEDR": {
+     "-9": "Blank",
+     "-8": "Unknown",
+     "0": "No triage for this visit but ESA does conduct triage",
+     "1": "Immediate",
+     "2": "Emergent",
+     "3": "Urgent",
+     "4": "Semi-urgent",
+     "5": "Nonurgent",
+     "7": "Visit occurred in ESA that does not conduct nursing triage"
+    },
+    "HDSTAT": {
+     "-9": "Blank",
+     "-8": "Unknown (data not available)",
+     "-7": "Not applicable",
+     "1": "Alive",
+     "2": "Dead"
+    },
+    "ARREMS": {
+     "-9": "Blank",
+     "-8": "Unknown",
+     "1": "Yes",
+     "2": "No"
+    },
+    "DIEDED": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "ENDOINT": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "CPR": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "ADMITHOS": {
+     "0": "No",
+     "1": "Yes"
+    },
+    "SEX": {
+     "1": "Female",
+     "2": "Male"
+    }
+   }
+  }
+ },
+ "dev_reference_year": 2018,
+ "problems": []
+}

@@ -1,0 +1,5 @@
+model,group,n,both_flag,model_only,nurse_only,neither,nri_component
+model_t95,critical,1044,649,358,16,21,0.3276
+model_t95,non_critical,41481,5154,19516,1271,15540,-0.4398
+model_matched_to_nurse_rate,critical,1044,507,213,158,166,0.0527
+model_matched_to_nurse_rate,non_critical,41481,2442,4248,3983,30808,-0.0064

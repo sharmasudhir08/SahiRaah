@@ -1,0 +1,178 @@
+name,type,lon,lat,icu_beds,vent_beds,source,s6_trauma,s6_cardiology,s6_neurology,s6_gynecology,cap_trauma_base,cap_trauma_pess,cap_trauma_opt,cap_cardiology_base,cap_cardiology_pess,cap_cardiology_opt,cap_neurology_base,cap_neurology_pess,cap_neurology_opt,cap_gynecology_base,cap_gynecology_pess,cap_gynecology_opt
+AASTHA HOSPITAL,Private,77.14172,28.73278,6,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+AIIMS Main Delhi,Central Government,77.21027,28.56736,133,0,Delhi bed portal 2023-12-18,1.0,1.0,1.0,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+"AIIMS, Trauma Delhi",Central Government,77.20153,28.56839,2,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Aashlok Hospital,Private,77.1991,28.56667,1,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Acharyashree Bhikshu Govt. Hospital,Delhi Government,77.14035,28.66217,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+Adarsh Multispeciality Hospital & Trauma Centre,Private,77.16882,28.71913,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"Akash Healthcare, Dwarka",Private,77.05331,28.60549,51,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Alshifa Hospital,Private,77.29301,28.55734,22,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Ambedkar Nagar hospital,Delhi Government,77.23839563,28.52220209,10,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Angel Agasta Multispeciality Hospital,Private,77.08577,28.58732,1,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Ansari Hospital, Sagarpur",Private,77.10485,28.60292,9,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Apex City Hospital, West Vinod Nagar",Private,77.30201,28.62682,4,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Ardent Ganpati,Private,77.03873,28.68224,7,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Arya Hospital,Private,77.07947,28.61738,20,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Ashray Medical Centre,Private,77.13669,28.64149,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+Astha Hospital,Private,77.14242,28.74378,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"B.M. Gupta Hospital, Uttam Nagar",Private,77.06137,28.61974,18,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"BLK Hospital, Pusa Road",Private,77.17972,28.6435,162,3,Delhi bed portal 2023-12-18,0.0,1.0,1.0,0.0,0,0,0,1,1,1,1,1,1,0,0,0
+"Bansal Global Hospital, Jahangirpuri",Private,77.16263,28.72768,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+Bara Hindurao Hospital,Central Government,77.21078,28.6757,22,14,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Base Hospital Delhi Cantt,Central Government,77.13676,28.60784,10,10,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Batra Hospital,Private,77.2458,28.51332,110,0,Delhi bed portal 2023-12-18,0.0,1.0,0.0,0.0,0,0,0,1,1,1,0,0,0,0,0,0
+"Bensups Hospital, Dwarka",Private,77.04445,28.59308,15,3,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Bhagat Chandra Hospital, Mahavir Enclave, Dwarka",Private,77.08122,28.59365,10,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Bhagwan Mahavir Hospital, Madhuban Chowk",Private,77.12902,28.70641,11,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Bhagwati Hospital, Rohini",Private,77.12955,28.71937,20,1,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Bhatia Global Hospital, Paschim Vihar",Private,77.08237,28.66579,7,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Bimla Devi Hospital,Private,77.30313,28.62049,7,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Brahm Shakti Hospital, Budh Vihar",Private,77.08126,28.71259,16,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Burari Hospital,Delhi Government,77.1899,28.76126,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+C M PATEL HOSPITAL,Private,77.28911,28.68961,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+CAREWELL MEDICAL CENTRE,Private,77.25434,28.53387,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"CD Global Hospital, Najafgarh Road",Private,77.039,28.68273,9,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Central Hospital,Private,77.09038,28.63675,8,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Cronus Multi speciality Hospital,Private,77.1859,28.50186,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"Cygnus Sonia Hospital, Nangloi",Private,77.05236,28.68273,19,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Deen Dayal Upadhyay hospital,Delhi Government,77.1123,28.62816,61,0,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Deep Chand Bandhu,Delhi Government,77.17788,28.68157,8,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Delhi Heart & Lung Institute, Pachkuian Road",Private,77.20538,28.64185,39,1,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Delhi multi speciality hospital,Private,77.0948,28.71202,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"Dharamshila Narayana Hosp., Vasundhra Enclave",Private,77.31413,28.60275,26,5,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Dharamvir Solanki Hospital, Rohini",Private,77.05802,28.71517,10,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Divya Prastha Hospital, RZ-37, Opposite Bagh Wala School, Main Road, Palam Colony, New Delhi 45",Private,77.08753,28.5847,10,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Dr Baba Saheb Ambedkar Hospital,Delhi Government,77.11319,28.71457,62,12,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+ESIC Hospital Jhilmil,Central Government,77.31133,28.66669,10,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+ESIC hospital Okhla,Central Government,77.28172,28.51438,12,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+East Delhi Medical Centre Mansarover Park,Private,77.29662,28.67632,5,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Fortis Escorts Heart Institute, Okhla",Private,77.27393,28.56088,24,3,Delhi bed portal 2023-12-18,0.0,1.0,0.0,0.0,0,0,0,1,1,1,0,0,0,0,0,0
+"Fortis Hospital, Shalimar Bagh",Private,77.1699,28.70976,78,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Fortis SS Hospital, Vasant Kunj",Private,77.16029,28.51943,65,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+GTB Hospital,Delhi Government,77.30942,28.68421,80,0,Delhi bed portal 2023-12-18,1.0,0.0,1.0,0.0,1,1,1,0,0,0,1,1,1,0,0,0
+Galaxy Hospital,Private,77.29508019,28.6531521,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"Gandhi Nursing Home, Uttam Nagar",Private,77.05359,28.62014,19,4,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Garg Hospital, Karkardooma",Private,77.05698,28.47481,4,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Goyal Hospital & Urology Centre, Krishna Nagar",Private,77.28243,28.66137,14,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Goyal Hospital, Paschim Vihar",Private,77.08533,28.66177,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"Gupta Multispecialty Hospital, Vivek Vihar",Private,77.15173,28.69237,6,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"HAHC Hospital, Hamdard Nagar",Private,77.25213,28.51507,56,1,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+HANDA NURSING HOME,Private,77.12522,28.65545,6,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Hardik Hospital,Private,77.05323,28.63689,4,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Holy Family Hospital, Okhla",Private,77.27512,28.56204,44,18,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"INDRAPRASTHA APOLLO HOSPITAL, SARITA VIHAR",Private,77.28286,28.54122,163,2,Delhi bed portal 2023-12-18,1.0,1.0,1.0,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+"Indian spinal injury centre,Vasant Kunj",Private,77.14232,28.53335,13,3,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Indira Gandhi Hospital, Dwarka",Delhi Government,77.06129,28.58059,330,245,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Ishan Hospital, Rohini",Private,77.13967,28.73376,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"Jain Hospital, Vikas Marg Extn.",Private,77.30876,28.6535,4,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Jaipur Golden Hospital, Rohini",Private,77.10957,28.69782,55,1,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Janakpuri Super Speciality Hospital Society,Delhi Government,77.08979,28.62147,30,0,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Jeevan Anmol Hospital, Mayur Vihar Phase-I",Private,77.29542,28.60629,2,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Jeewan Mala Hospital, Rohtak Road",Private,77.19743,28.65816,11,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Jeewan Moti Khera Hospital, Nangloi",Private,77.06683,28.68045,2,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Jeewan Nursing Home, Pusa Road",Private,77.18807,28.64381,6,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Jivisha Advanced Medical Centre,Private,77.10827995,28.66465817,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+Jivodaya Hospital,Private,77.17269347,28.69317604,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+Jyoti Nursing Home,Private,77.29224,28.69179,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+Kailash deepak Hospital,Private,77.3008662,28.6455034,26,10,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Kalawati Saran Children's Hospital (LHMC),Central Government,77.21084,28.63614,40,5,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Kalra Hospital, Dwarka",Private,77.03713,28.62024,6,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Kalra Hospital, Kirti Nagar",Private,77.13856,28.65542,45,1,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Kapil Multispecialty Hospital, Nathupura",Private,77.18171,28.76784,10,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Khandelwal Hospital And Urology Center,Private,77.2878,28.6606,6,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Konark Hospital, Nangloi",Private,77.06389,28.67761,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"Kukreja Hospital and Heart Centre, Rajouri Garden",Private,77.11703,28.64698,32,0,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+LHMC,Central Government,77.2142,28.63572,113,86,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Lifeline Hospital,Private,77.28184,28.64233,7,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Lok Nayak Hospital,Delhi Government,77.2386,28.63846,150,0,Delhi bed portal 2023-12-18,1.0,1.0,1.0,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+"MANIPAL HOSPITAL, DWARKA",Private,77.06944,28.59557,46,7,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"MAX SS HOSPITAL, PATPARGANJ",Private,77.309,28.63313,130,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"MGS Hospital, Punjabi Bagh",Private,77.13468,28.67413,25,1,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Maha Durga Charitable Trust Hospital,Private,77.18658,28.71446,30,9,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Maharaja Agrasen Hospital, Dwarka",Private,77.07848,28.59357,12,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Maharaja Agrasen Hospital, Punjabi Bagh",Private,77.13416,28.67423,63,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Makkar Multispeciality Hospital,Private,77.28259,28.64131,16,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Malik Radix Hospital,Private,77.2883,28.63624,9,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Mansaram Hospital, Nangloi",Private,77.05889,28.67247,5,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Mata Chanan Devi Hospital, Janakpuri",Private,77.07834,28.61895,55,1,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Max East/West Block,Private,77.21174,28.53086,92,5,Delhi bed portal 2023-12-18,1.0,1.0,1.0,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+"Max SS Hospital, Shalimar Bagh",Private,77.15259,28.72788,90,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Max Smart Gujarmal Modi hospital ,Saket",Private,77.21174,28.53086,52,7,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Medeor Hospital, Dwarka",Private,77.04547,28.59644,8,4,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Medeor Hospital, Qutab Instl. Area",Private,77.18121,28.53752,4,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Metro Hospital, Preet Vihar",Private,77.29479,28.63859,9,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Mool Chand Khairati Ram Hospital, Lajpat Nagar",Private,77.23514,28.56665,33,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"NKS Hospital, Gulabi Bagh",Private,77.19076,28.67547,30,1,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"National Heart Institute, East of Kailash",Private,77.2457,28.55765,29,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+National Institute of TB and Respiratory Diseases (LRS TB),Central Government,77.18919,28.52892,6,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Navjeevan Hospital, Pitampura",Private,77.10878,28.69505,7,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Nestiva Hospital,Private,77.17461,28.55338,4,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Nidaan Hospital,Private,77.2285,28.50102,7,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Nirmal Hospital,Private,77.0812,28.70536,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+Nirmala Hospital,Private,77.0012,28.63487,3,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Northern Railway,Central Government,77.20883,28.69831,26,14,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Panchsheel Hospital, Yamuna Vihar",Private,77.2797,28.70191,3,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Park Hospital, Meera Bagh",Private,77.093359,28.651801,17,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Parmeshwari Devi Hospital,Private,77.15243,28.52706,1,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Patel Hospital,Private,77.20473,28.71807,3,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Pentagram,Private,77.26318,28.70796,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+Pentamed Hospital,Private,77.19196,28.69955,8,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Primus Super Specialty Hospital, Chanakyapuri",Private,77.181702,28.592501,29,3,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Pt.RRM Hospital,Private,77.01559,28.66535,3,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Pushpanjali Medical Centre, Pushpanjali Enclave, Vikas Marg Ext.",Private,77.276507,28.630963,8,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Pushpawati Singhania Hospital, Saket",Private,77.22546,28.53333,33,3,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+RAM LAL KUNDAN LAL ORTHOPAEDIC HOSPITAL,Private,77.2339977467427,28.5650407270225,6,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"RLKC Metro Hospital, Naraina",Private,77.15473,28.65138,1,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+ROSEWOOD HOSPITAL,Private,76.99261,28.6104,4,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+RS Grover Memorial Hospital,Private,77.2774,28.64283,8,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Rajan Babu Institute of Pulmonary  Medicine and tuberculosis,Central Government,77.20461,28.70045,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+Rajeev Gandhi Super Speciality Hospital,Delhi Government,77.31647,28.68949,367,300,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Rajiv Gandhi Cancer Institute & RC, Rohini*",Private,77.11145,28.71692,15,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Ram Manohar Lohia Hospital,Central Government,77.2027,28.62602,95,30,Delhi bed portal 2023-12-18,1.0,1.0,1.0,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+"Revive Hospital,tilak nagar",Private,77.1015,28.63936,15,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+SAMA HOSPITAL,Private,77.22693,28.55478,2,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+SATYA MULTISPECIALITY HOSPITAL,Private,77.03936,28.62697,2,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+SINGHAL HOSPITAL,Private,77.08849147,28.596099,14,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Safdarjung Hospital,Central Government,77.20583,28.56829,85,18,Delhi bed portal 2023-12-18,1.0,1.0,1.0,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+Sanjay Gandhi Memorial Hospital,Delhi Government,77.088339,28.692827,33,25,Delhi bed portal 2023-12-18,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+"Sanjeevan Medical Res. , Daryaganj",Private,77.243081,28.641297,6,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Sant Parmanand Hospital, Civil Lines",Private,77.22413,28.67869,8,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Santom Hospital, Prashant Vihar",Private,77.13842,28.71422,5,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Saroj Super Speciality Hospital,Private,77.12921,28.70946,62,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Satyabhama Hospital, Nangloi",Private,77.063446,28.676933,9,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Satyawati Harishchand Hsopital,Delhi Government,77.10336,28.84076,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"Sehgal Neo Hospital, Paschim Vihar",Private,77.09146,28.657838,10,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Shakuntala Nursing Home, West Sagarpur",Private,77.10653,28.60644,5,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Shanti Mukand Hospital, Vikas Marg Extn.",Private,77.30170288,28.64587555,54,1,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Shree Agarsain International Hospital, Rohini- 22",Private,77.065336,28.718144,32,4,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Shri Ram Singh Hospital, Krishna Nagar",Private,77.287616,28.660494,16,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Shrine Hospital,Private,77.11955551,28.74478474,3,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Singhal Medical  Centre,Private,77.28146657,28.66938194,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+Sir Ganga Ram Hospital,Private,77.18955522,28.63865766,148,14,Delhi bed portal 2023-12-18,0.0,1.0,1.0,1.0,0,0,0,1,1,1,1,1,1,1,1,1
+"Sitaram Bhartia Institute of Science & Res., Qutab Institutional Area",Private,77.18473583,28.53813659,5,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Sri Balaji Action Medical Inst., Paschim Vihar",Private,77.11027803,28.67402842,128,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"St. Stephens Hospital, Tis Hazari",Private,77.21463595,28.66693829,40,5,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Sunrise Hospital,Private,77.26596918,28.57728426,0,0,Delhi bed portal 2023-12-18,,,,,0,0,0,0,0,0,0,0,0,0,0,0
+"Surya Hospital, Krishna Nagar",Private,77.285972,28.662908,5,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Sushila Hospial,Private,77.0838,28.85987,20,0,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Swami Dayanand,Central Government,77.30066355,28.70005607,24,0,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Tarak Hospital, Uttam Nagar",Private,77.030207,28.6192,12,2,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Tirath Ram Shah Charitable Hospital, Civil Lines",Private,77.217262,28.670903,40,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+Tulsi Multispeciality Hospital & Critical Care Unit,Private,77.29165725,28.68832018,2,0,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+"Universal Centre of Health services, Kalkaji",Private,77.30853,28.48835,20,2,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+VIMHANS,Private,77.25073284,28.56993342,26,9,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+"Venkateshwar Hospital, Dwarka",Private,77.03757,28.58905,56,3,Delhi bed portal 2023-12-18,,,,,1,0,1,1,0,1,1,0,1,1,0,1
+khanna hospital,Private,77.08378,28.61557,2,1,Delhi bed portal 2023-12-18,,,,,0,0,1,0,0,1,0,0,1,0,0,1
+Noida Institute of Medical Sciences,private,77.391,28.5453,20,10,author table S6,1.0,0.0,0.0,0.0,1,1,1,0,0,0,0,0,0,0,0,0
+Fortis Noida,private,77.355,28.581,30,18,author table S6,0.0,1.0,0.0,0.0,0,0,0,1,1,1,0,0,0,0,0,0
+Kailash Hospital Noida,private,77.326,28.5697,15,10,author table S6,0.0,0.0,0.0,1.0,0,0,0,0,0,0,0,0,0,1,1,1
+Yatharth Hospital Greater Noida,private,77.504,28.4744,25,15,author table S6,1.0,0.0,0.0,1.0,1,1,1,0,0,0,0,0,0,1,1,1
+Sharda Hospital,private,77.488,28.473,35,20,author table S6,1.0,1.0,1.0,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+Medanta The Medicity,private,77.0498,28.4402,110,55,author table S6,1.0,1.0,1.0,1.0,1,1,1,1,1,1,1,1,1,1,1,1
+Fortis Memorial Research Institute,private,77.085,28.465,45,25,author table S6,0.0,1.0,1.0,0.0,0,0,0,1,1,1,1,1,1,0,0,0
+Artemis Hospital Gurugram,private,77.091,28.436,40,22,author table S6,0.0,1.0,0.0,1.0,0,0,0,1,1,1,0,0,0,1,1,1
+Max Hospital Gurugram,private,77.048,28.43,30,18,author table S6,0.0,1.0,0.0,0.0,0,0,0,1,1,1,0,0,0,0,0,0
+Civil Hospital Gurugram,government,77.027,28.462,20,10,author table S6,1.0,0.0,0.0,0.0,1,1,1,0,0,0,0,0,0,0,0,0
+Rockland Hospital,private,77.227,28.513,15,8,author table S6,0.0,0.0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+ESIC Hospital Faridabad,government,77.308,28.426,25,12,author table S6,1.0,0.0,0.0,1.0,1,1,1,0,0,0,0,0,0,1,1,1
+Asian Hospital Faridabad,private,77.313,28.416,30,15,author table S6,0.0,1.0,0.0,1.0,0,0,0,1,1,1,0,0,0,1,1,1

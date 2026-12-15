@@ -1,0 +1,49 @@
+{
+ "flow": {
+  "triaged_1_5": 142288,
+  "excluded_left_unseen_or_AMA": 3410,
+  "analysed": 138878,
+  "critical_events": 2458
+ },
+ "n_used": 138878,
+ "events": 2458,
+ "partition": {
+  "tuning_n": 41663,
+  "tuning_events": 737,
+  "comparison_n": 97215,
+  "comparison_events": 1721,
+  "tune_frac": 0.3,
+  "seed": 20261127
+ },
+ "complaint_groups": {
+  "abdominal_gi": 19315,
+  "musculoskeletal": 18775,
+  "trauma_injury": 17811,
+  "other": 14635,
+  "fever_infection": 14459,
+  "chest_cardiac": 8759,
+  "skin_allergy": 7064,
+  "respiratory": 6921,
+  "headache_dizziness": 6618,
+  "eye_ent_dental": 5923,
+  "psychiatric": 4898,
+  "obstetric_gyn": 3603,
+  "urinary_renal": 2532,
+  "poisoning": 1718,
+  "altered_consciousness": 1441,
+  "seizure": 1110,
+  "neuro_deficit": 924,
+  "gi_bleeding": 748,
+  "other_bleeding": 741,
+  "burns": 443,
+  "diabetes_metabolic": 440
+ },
+ "missing_rate": {
+  "age": 0.0,
+  "hr": 0.0442,
+  "sbp": 0.1001,
+  "rr": 0.0322,
+  "spo2": 0.0694,
+  "temp_c": 0.0396
+ }
+}

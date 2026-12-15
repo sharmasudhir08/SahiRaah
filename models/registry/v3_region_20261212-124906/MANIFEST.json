@@ -1,0 +1,25 @@
+{
+ "version": "v3-region",
+ "sha256": {
+  "Midwest_seed0.txt": "81c996947769896d7dab8e3c5fa9c6ed71bf5600c4bb39b518af3ee7729dd9bb",
+  "Midwest_seed1.txt": "19ac32e63628f9096ae21824b607e9ae895188b3774dd175763365e9a29c9dc9",
+  "Midwest_seed2.txt": "c9cccff517b2ff4b79b473dc626ae05044c76146714e2fed2a4924052b3eefe7",
+  "Midwest_seed3.txt": "f19ccf10a2c429e408e7720a0983af6f1a90adef17eae4b7681e3651b1d1600b",
+  "Midwest_seed4.txt": "a1252e99dbb0ad89dbe7e97e5b3a32f366e59be7030fb06c7e5c3c7f0973d25a",
+  "Northeast_seed0.txt": "2066c33fc2f2037b4db287a6cdb1d69bd0f46fdde3342451e5af3896370f6380",
+  "Northeast_seed1.txt": "888eb0dfde3456cca9135ad71a83e07837128fa5b2aa45fdd96e97c5f00c730a",
+  "Northeast_seed2.txt": "59ebf65e4f3fd6ea3b80a4fab3c96d3a07838b043ce6bf92d0fef3a2cf8b853f",
+  "Northeast_seed3.txt": "91c68861f49207b14d7d932c0d21d007a9f24ecea261be760e2750f3a1189119",
+  "Northeast_seed4.txt": "d1874fca46077b9fbee9c582ac531ee4bcadd7bab7b93b76f4577f3c07fa227d",
+  "South_seed0.txt": "d144fc8ce8f4ff6e4e113d4e545dc565ebd8d043e0ac73ee1365560ac93863b3",
+  "South_seed1.txt": "1b7097bb00ec49698d192dd9ac20af6bdd042c9001074c4f78733510e150c478",
+  "South_seed2.txt": "bb5ffe1907265cd559627a352abd42f955e9117b388ade4f91eafee16330df86",
+  "South_seed3.txt": "7c2b86b8bc86d53a1e9069ceffa5a2a759c91f1fd2df9403b64691458f2f2d95",
+  "South_seed4.txt": "c66b7f572197a6d5159b669cec801ac0e3e3f71f1d1fc622083f60b2a84d6c33",
+  "West_seed0.txt": "8aad91c0f9feb30747ebf9b0a98ea41888b2fe450d80b2cf9831fd4f464e0629",
+  "West_seed1.txt": "cab4d1cac8fd636bb72a2854bb8627454cf5a766d8115c2438c21aaa50418977",
+  "West_seed2.txt": "3627e4ac808c21e833b3e3678a77f3cfc101570af096c5a5b7bd6c51a138525e",
+  "West_seed3.txt": "70c73c0918311bd6ed16b4aae3a53f343a5017e0099a8dc36a65b1113e882fbd",
+  "West_seed4.txt": "c47fbf92b04824920c42006fd080cd79025563b4de323f70c819ce732508a534"
+ }
+}

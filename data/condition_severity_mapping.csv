@@ -1,0 +1,16 @@
+condition,severity_level,required_specialty,needs_icu,needs_ventilator,ambulance_type_required
+Heart Attack,critical,Cardiac,1,1,ALS
+Stroke,critical,Neurology,1,1,ALS
+Severe Road Accident / Trauma,critical,Trauma,1,1,ALS
+Major Burns,critical,Trauma,1,1,ALS
+Severe Breathing Difficulty,critical,Pulmonology,1,1,ALS
+Poisoning / Overdose,high,General Medicine,1,0,ALS
+High Fever with Seizures,high,Pediatrics/Neurology,1,0,ALS
+Deep Cuts with Heavy Bleeding,high,Trauma,0,0,ALS
+Fractures (Compound),medium,Orthopedics,0,0,BLS
+Moderate Breathing Difficulty,medium,Pulmonology,0,0,BLS
+Diabetic Emergency,medium,General Medicine,0,0,BLS
+Pregnancy Complication,high,Gynecology,1,0,ALS
+Minor Accident / Sprain,low,Orthopedics,0,0,BLS
+Fever / Flu,low,General Medicine,0,0,BLS
+Minor Cuts / Bruises,low,General Medicine,0,0,BLS

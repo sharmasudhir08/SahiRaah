@@ -1,0 +1,23 @@
+{
+ "backend": "graph",
+ "boundary": "OSM admin_level=4",
+ "bbox": [
+  76.8,
+  28.25,
+  77.65,
+  28.95
+ ],
+ "n_cells": 1967,
+ "n_hosp": 177,
+ "n_amb": 380,
+ "t95": 0.0042198233562316,
+ "paper1_registry": "models\\registry\\v3_final_20261203-191053",
+ "built": "2026-12-15 12:34:43",
+ "minutes": 3.1,
+ "geocode_summary": {
+  "matched": 328,
+  "district fallback": 52
+ },
+ "version": "v2 (D-114)",
+ "approximate_travel_times": false
+}

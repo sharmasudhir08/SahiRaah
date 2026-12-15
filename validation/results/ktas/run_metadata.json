@@ -1,0 +1,21 @@
+{
+ "script": "validation/ktas_external_validation.py",
+ "date": "2026-11-27 10:17:18",
+ "runtime_s": 36.4,
+ "seed": 20261127,
+ "imputations": 20,
+ "bootstrap": 2000,
+ "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "cpu_count": 20,
+ "versions": {
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1",
+  "xgboost": "2.0.0",
+  "scipy": "1.18.1"
+ },
+ "model_file": "triage_models.joblib",
+ "model_trained_here": false,
+ "source": "data/KTAS triage dataset/pone.0216972.s001.xlsx"
+}

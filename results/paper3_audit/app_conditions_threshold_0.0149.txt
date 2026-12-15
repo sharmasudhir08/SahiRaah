@@ -1,0 +1,15 @@
+Heart attack               critical chest_cardiac        0.0249 ages>=5%: 69 from 0 child 1 
+Stroke                     critical neuro_deficit        0.0391 ages>=5%: 76 from 0 child 1 
+Serious accident           critical trauma_injury        0.0105 ages>=5%: 39 from 23 child 0 
+Major burns                critical burns                0.022 ages>=5%: 78 from 0 child 1 
+Severe breathing trouble   critical respiratory          0.0284 ages>=5%: 98 from 0 child 9 
+Poisoning                  high     poisoning            0.0972 ages>=5%: 85 from 0 child 2 
+High fever with fits       high     seizure              0.0262 ages>=5%: 89 from 0 child 11 
+Deep cut, heavy bleeding   high     trauma_injury        0.0105 ages>=5%: 39 from 23 child 0 
+Pregnancy problem          high     obstetric_gyn        0.0164 ages>=5%: 63 from 37 child 0 
+Broken bone                medium   trauma_injury        0.0105 ages>=5%: 39 from 23 child 0 CHANGES
+Some breathing trouble     medium   respiratory          0.0284 ages>=5%: 98 from 0 child 9 CHANGES
+Sugar emergency            medium   diabetes_metabolic   0.0284 ages>=5%: 100 from 0 child 11 CHANGES
+Sprain or small injury     low      trauma_injury        0.0105 ages>=5%: 39 from 23 child 0 CHANGES
+Fever or cold              low      fever_infection      0.01 ages>=5%: 51 from 49 child 0 CHANGES
+Small cut or bruise        low      trauma_injury        0.0105 ages>=5%: 39 from 23 child 0 CHANGES

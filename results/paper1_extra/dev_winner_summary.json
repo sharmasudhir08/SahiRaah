@@ -1,0 +1,17 @@
+{
+ "winner": "lightgbm",
+ "runner_up": "xgboost",
+ "winner_auroc_seed_averaged": 0.8619311328241376,
+ "winner_ci_lo": 0.8542232477173919,
+ "winner_ci_hi": 0.8709797663026304,
+ "diff_vs_runner_up": 0.007056204263713887,
+ "diff_lo": 0.004994494598507715,
+ "diff_hi": 0.008857771898159816,
+ "n": 97215,
+ "events": 1721,
+ "event_pct": 1.77030293678959,
+ "mean_predicted_pct": 1.7436446537602224,
+ "o_to_e": 1.0152888278995826,
+ "cal_slope": 1.0409485647230874,
+ "cal_intercept": 0.14422850588610575
+}

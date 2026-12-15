@@ -1,0 +1,2 @@
+model_only_cv_auroc,model_plus_nurse_cv_auroc,diff,diff_lo,diff_hi,note
+0.8493,0.8791,0.0297,0.0247,0.0363,"exploratory, nurse triage is an in-ED reference with incorporation bias (D-77); not a dispatch-time input"

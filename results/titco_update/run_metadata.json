@@ -1,0 +1,27 @@
+{
+ "script": "validation/titco_updating_cv.py",
+ "smoke_test": false,
+ "winner_algorithm": "lightgbm",
+ "flow": {
+  "titco_total": 16000,
+  "excluded_preintubated": 486,
+  "excluded_missing_outcome": 1,
+  "analysed": 15513,
+  "deaths": 3327
+ },
+ "n": 15513,
+ "deaths": 3327,
+ "seeds": [
+  20261127,
+  20261128,
+  20261129,
+  20261130,
+  20261131
+ ],
+ "folds": 5,
+ "inner_trials": 20,
+ "best_score_comparator": "neg_GAP",
+ "runtime_min": 154.22,
+ "model_file": "models\\registry\\v3_final_20261203-191053\\crit\\final_model.joblib",
+ "model_sha256": "845c04f94999572c23dc98331905324ea884f71ec48529f1005d3221078bf584"
+}

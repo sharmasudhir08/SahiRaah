@@ -1,0 +1,33 @@
+# secrets and personal data: never commit
+.env
+.env.*
+!env.example
+runtime/
+*.sqlite
+# data, models and builds: layers 2 and 3 (see DATA.md and deposit/)
+data/*
+!data/ambulances.csv
+!data/hospitals.csv
+!data/condition_severity_mapping.csv
+*.joblib
+*.ubj
+*.cbm
+*.pkl
+*.npy
+*.npz
+*.parquet
+sim/build/
+# tooling
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+product/web/dist/
+native/android/local.properties
+native/android/app/build/
+native/android/.gradle/
+native/www/
+native/dist/
+*.apk
+*.pdf
+.DS_Store

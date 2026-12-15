@@ -1,0 +1,152 @@
+[
+ {
+  "condition": "Heart attack",
+  "rule": "critical",
+  "group": "chest_cardiac",
+  "p_default": 0.0249,
+  "ages_flagged": 47,
+  "min_age": 52,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "Stroke",
+  "rule": "critical",
+  "group": "neuro_deficit",
+  "p_default": 0.0391,
+  "ages_flagged": 48,
+  "min_age": 52,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "Serious accident",
+  "rule": "critical",
+  "group": "trauma_injury",
+  "p_default": 0.0105,
+  "ages_flagged": 0,
+  "min_age": null,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "Major burns",
+  "rule": "critical",
+  "group": "burns",
+  "p_default": 0.022,
+  "ages_flagged": 39,
+  "min_age": 61,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "Severe breathing trouble",
+  "rule": "critical",
+  "group": "respiratory",
+  "p_default": 0.0284,
+  "ages_flagged": 49,
+  "min_age": 51,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "Poisoning",
+  "rule": "high",
+  "group": "poisoning",
+  "p_default": 0.0972,
+  "ages_flagged": 59,
+  "min_age": 23,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "High fever with fits",
+  "rule": "high",
+  "group": "seizure",
+  "p_default": 0.0262,
+  "ages_flagged": 48,
+  "min_age": 52,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "Deep cut, heavy bleeding",
+  "rule": "high",
+  "group": "trauma_injury",
+  "p_default": 0.0105,
+  "ages_flagged": 0,
+  "min_age": null,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "Pregnancy problem",
+  "rule": "high",
+  "group": "obstetric_gyn",
+  "p_default": 0.0164,
+  "ages_flagged": 26,
+  "min_age": 74,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "Broken bone",
+  "rule": "medium",
+  "group": "trauma_injury",
+  "p_default": 0.0105,
+  "ages_flagged": 0,
+  "min_age": null,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "Some breathing trouble",
+  "rule": "medium",
+  "group": "respiratory",
+  "p_default": 0.0284,
+  "ages_flagged": 49,
+  "min_age": 51,
+  "child_ages_flagged": 0,
+  "can_change": true
+ },
+ {
+  "condition": "Sugar emergency",
+  "rule": "medium",
+  "group": "diabetes_metabolic",
+  "p_default": 0.0284,
+  "ages_flagged": 78,
+  "min_age": 0,
+  "child_ages_flagged": 11,
+  "can_change": true
+ },
+ {
+  "condition": "Sprain or small injury",
+  "rule": "low",
+  "group": "trauma_injury",
+  "p_default": 0.0105,
+  "ages_flagged": 0,
+  "min_age": null,
+  "child_ages_flagged": 0,
+  "can_change": false
+ },
+ {
+  "condition": "Fever or cold",
+  "rule": "low",
+  "group": "fever_infection",
+  "p_default": 0.01,
+  "ages_flagged": 25,
+  "min_age": 74,
+  "child_ages_flagged": 0,
+  "can_change": true
+ },
+ {
+  "condition": "Small cut or bruise",
+  "rule": "low",
+  "group": "trauma_injury",
+  "p_default": 0.0105,
+  "ages_flagged": 0,
+  "min_age": null,
+  "child_ages_flagged": 0,
+  "can_change": false
+ }
+]

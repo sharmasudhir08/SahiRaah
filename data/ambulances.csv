@@ -1,0 +1,16 @@
+ambulance_id,type,current_latitude,current_longitude,status,base_city,last_updated
+A001,ALS,28.6139,77.2090,available,New Delhi,2026-09-27 10:00
+A002,BLS,28.6280,77.2180,available,New Delhi,2026-09-27 10:00
+A003,ALS,28.5700,77.2400,on_duty,New Delhi,2026-09-27 10:00
+A004,BLS,28.6500,77.2500,available,New Delhi,2026-09-27 10:00
+A005,ALS,28.5900,77.2000,available,New Delhi,2026-09-27 10:00
+A006,BLS,28.5450,77.3900,available,Noida,2026-09-27 10:00
+A007,ALS,28.5700,77.3300,on_duty,Noida,2026-09-27 10:00
+A008,BLS,28.4750,77.5000,available,Greater Noida,2026-09-27 10:00
+A009,ALS,28.4400,77.0500,available,Gurugram,2026-09-27 10:00
+A010,BLS,28.4650,77.0850,available,Gurugram,2026-09-27 10:00
+A011,ALS,28.4360,77.0900,on_duty,Gurugram,2026-09-27 10:00
+A012,BLS,28.4260,77.3100,available,Faridabad,2026-09-27 10:00
+A013,ALS,28.4160,77.3150,available,Faridabad,2026-09-27 10:00
+A014,BLS,28.6800,77.3100,available,New Delhi,2026-09-27 10:00
+A015,ALS,28.6400,77.1900,available,New Delhi,2026-09-27 10:00

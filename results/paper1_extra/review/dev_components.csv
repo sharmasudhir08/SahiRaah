@@ -1,0 +1,6 @@
+component,events,missed_threshold,missed_rule
+ICU admission,2014,96,95
+Endotracheal intubation,329,8,8
+Death without ICU admission,292,3,3
+"Intubation or CPR only (no ICU admission, no death)",152,10,10
+Any critical outcome,2458,109,108

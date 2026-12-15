@@ -1,0 +1,906 @@
+{
+ "analysis": "post hoc second read of the test years (PI approved 2026-12-15, D-113)",
+ "smoke_test": false,
+ "n": 42525,
+ "events": 1044,
+ "clusters": 602,
+ "B": 2000,
+ "logreg": {
+  "dev_oof_auroc": 0.853437295009465,
+  "t95": 0.005032683519407648,
+  "dev_sensitivity": 0.9593165174938975,
+  "dev_flag_share": 0.600980716888204,
+  "registry": "models/registry/v3_logreg_review_20261215-101026",
+  "test_auroc": 0.8363326176846326,
+  "test_auprc": 0.1671214920677476,
+  "test_brier": 0.021975232653424406,
+  "test_observed_to_expected": 1.1918003165398041
+ },
+ "counts": {
+  "all": {
+   "n": 42525,
+   "events": 1044,
+   "missed_rule": 34,
+   "missed_threshold": 37
+  },
+  "ambulance": {
+   "n": 7675,
+   "events": 611,
+   "missed_rule": 15,
+   "missed_threshold": 16
+  },
+  "not ambulance": {
+   "n": 34850,
+   "events": 433,
+   "missed_rule": 19,
+   "missed_threshold": 21
+  },
+  "children <18": {
+   "n": 8798,
+   "events": 46,
+   "missed_rule": 7,
+   "missed_threshold": 10
+  },
+  "adults >=18": {
+   "n": 33727,
+   "events": 998,
+   "missed_rule": 27,
+   "missed_threshold": 27
+  },
+  "age >=65": {
+   "n": 8336,
+   "events": 534,
+   "missed_rule": 3,
+   "missed_threshold": 3
+  },
+  "female": {
+   "n": 22658,
+   "events": 489,
+   "missed_rule": 21,
+   "missed_threshold": 21
+  },
+  "male": {
+   "n": 19867,
+   "events": 555,
+   "missed_rule": 13,
+   "missed_threshold": 16
+  },
+  "trauma complaints": {
+   "n": 5138,
+   "events": 82,
+   "missed_rule": 9,
+   "missed_threshold": 9
+  },
+  "medical complaints": {
+   "n": 37387,
+   "events": 962,
+   "missed_rule": 25,
+   "missed_threshold": 28
+  }
+ },
+ "components": [
+  {
+   "component": "ICU admission",
+   "events": 865,
+   "missed_threshold": 32,
+   "missed_rule": 29
+  },
+  {
+   "component": "Endotracheal intubation",
+   "events": 113,
+   "missed_threshold": 3,
+   "missed_rule": 3
+  },
+  {
+   "component": "Death without ICU admission",
+   "events": 134,
+   "missed_threshold": 3,
+   "missed_rule": 3
+  },
+  {
+   "component": "Intubation or CPR only (no ICU admission, no death)",
+   "events": 45,
+   "missed_threshold": 2,
+   "missed_rule": 2
+  },
+  {
+   "component": "Any critical outcome",
+   "events": 1044,
+   "missed_threshold": 37,
+   "missed_rule": 34
+  }
+ ],
+ "estimates": {
+  "all|rule|missed": {
+   "estimate": 0.03256704980842917,
+   "ci95": [
+    0.022299534146099677,
+    0.044031445806926486
+   ]
+  },
+  "all|rule|flagged": {
+   "estimate": 0.6128159905937683,
+   "ci95": [
+    0.6018206389992158,
+    0.6236805013774159
+   ]
+  },
+  "all|threshold_only|missed": {
+   "estimate": 0.03544061302681989,
+   "ci95": [
+    0.02414852279600594,
+    0.04796097257346744
+   ]
+  },
+  "all|threshold_only|flagged": {
+   "estimate": 0.6038095238095238,
+   "ci95": [
+    0.5927498592092171,
+    0.6148479366031365
+   ]
+  },
+  "all|call_threshold|missed": {
+   "estimate": 0.04501915708812265,
+   "ci95": [
+    0.03150386498943729,
+    0.06047768214292609
+   ]
+  },
+  "all|call_threshold|flagged": {
+   "estimate": 0.6756731334509112,
+   "ci95": [
+    0.6630272488481727,
+    0.6876957584145854
+   ]
+  },
+  "all|nurse_1_2|missed": {
+   "estimate": 0.3630268199233716,
+   "ci95": [
+    0.3222898685256115,
+    0.40320057467012793
+   ]
+  },
+  "all|nurse_1_2|flagged": {
+   "estimate": 0.16672545561434451,
+   "ci95": [
+    0.15640567330815017,
+    0.17721830925681792
+   ]
+  },
+  "all|model_at_nurse_rate|missed": {
+   "estimate": 0.3314176245210728,
+   "ci95": [
+    0.2879837194862785,
+    0.36711302083333336
+   ]
+  },
+  "all|model_minus_nurse|missed": {
+   "estimate": -0.031609195402298784,
+   "ci95": [
+    -0.07656028855053792,
+    0.008937615581803927
+   ]
+  },
+  "ambulance|rule|missed": {
+   "estimate": 0.02454991816693941,
+   "ci95": [
+    0.012938628579277939,
+    0.038155802861685184
+   ]
+  },
+  "ambulance|rule|flagged": {
+   "estimate": 0.8440390879478827,
+   "ci95": [
+    0.8280549417633097,
+    0.857994262570029
+   ]
+  },
+  "ambulance|threshold_only|missed": {
+   "estimate": 0.026186579378068786,
+   "ci95": [
+    0.013512943803837538,
+    0.04152849476105289
+   ]
+  },
+  "ambulance|threshold_only|flagged": {
+   "estimate": 0.8299674267100977,
+   "ci95": [
+    0.8139516438924669,
+    0.844351639763059
+   ]
+  },
+  "ambulance|call_threshold|missed": {
+   "estimate": 0.03109656301145658,
+   "ci95": [
+    0.016819250636034278,
+    0.049103240255752655
+   ]
+  },
+  "ambulance|call_threshold|flagged": {
+   "estimate": 0.8733550488599349,
+   "ci95": [
+    0.858678647783835,
+    0.8863848379265737
+   ]
+  },
+  "ambulance|nurse_1_2|missed": {
+   "estimate": 0.27495908346972175,
+   "ci95": [
+    0.23180157857476386,
+    0.3202624207577768
+   ]
+  },
+  "ambulance|nurse_1_2|flagged": {
+   "estimate": 0.34175895765472314,
+   "ci95": [
+    0.32329834562712334,
+    0.3608773698972433
+   ]
+  },
+  "ambulance|model_at_nurse_rate|missed": {
+   "estimate": 0.28477905073649756,
+   "ci95": [
+    0.244995826709062,
+    0.32686542101728033
+   ]
+  },
+  "ambulance|model_minus_nurse|missed": {
+   "estimate": 0.009819967266775809,
+   "ci95": [
+    -0.038761981458202456,
+    0.057107531406839274
+   ]
+  },
+  "not ambulance|rule|missed": {
+   "estimate": 0.04387990762124716,
+   "ci95": [
+    0.02515723270440251,
+    0.06700006982265042
+   ]
+  },
+  "not ambulance|rule|flagged": {
+   "estimate": 0.5618938307030129,
+   "ci95": [
+    0.5512667172606058,
+    0.5721927445811711
+   ]
+  },
+  "not ambulance|threshold_only|missed": {
+   "estimate": 0.0484988452655889,
+   "ci95": [
+    0.027996055684454783,
+    0.07178537657136494
+   ]
+  },
+  "not ambulance|threshold_only|flagged": {
+   "estimate": 0.5540028694404591,
+   "ci95": [
+    0.54340073582906,
+    0.5643263438436126
+   ]
+  },
+  "not ambulance|call_threshold|missed": {
+   "estimate": 0.0646651270207852,
+   "ci95": [
+    0.04053826298208324,
+    0.09190497748937342
+   ]
+  },
+  "not ambulance|call_threshold|flagged": {
+   "estimate": 0.6321377331420373,
+   "ci95": [
+    0.6191436227344115,
+    0.6444140969088751
+   ]
+  },
+  "not ambulance|nurse_1_2|missed": {
+   "estimate": 0.48729792147806006,
+   "ci95": [
+    0.4349027067863633,
+    0.5388281184814351
+   ]
+  },
+  "not ambulance|nurse_1_2|flagged": {
+   "estimate": 0.12817790530846485,
+   "ci95": [
+    0.11866946112032821,
+    0.13777794177229843
+   ]
+  },
+  "not ambulance|model_at_nurse_rate|missed": {
+   "estimate": 0.4203233256351039,
+   "ci95": [
+    0.368564961787184,
+    0.4736910635964912
+   ]
+  },
+  "not ambulance|model_minus_nurse|missed": {
+   "estimate": -0.06697459584295617,
+   "ci95": [
+    -0.1329219409282701,
+    0.0
+   ]
+  },
+  "children <18|rule|missed": {
+   "estimate": 0.15217391304347827,
+   "ci95": [
+    0.05079578338156261,
+    0.2857142857142857
+   ]
+  },
+  "children <18|rule|flagged": {
+   "estimate": 0.25289838599681747,
+   "ci95": [
+    0.2364802298618067,
+    0.26862723419886225
+   ]
+  },
+  "children <18|threshold_only|missed": {
+   "estimate": 0.21739130434782605,
+   "ci95": [
+    0.09613095238095237,
+    0.3548566308243727
+   ]
+  },
+  "children <18|threshold_only|flagged": {
+   "estimate": 0.23289383950897932,
+   "ci95": [
+    0.21751138598059094,
+    0.2474760328311677
+   ]
+  },
+  "children <18|call_threshold|missed": {
+   "estimate": 0.4130434782608695,
+   "ci95": [
+    0.27582826233941854,
+    0.576973684210526
+   ]
+  },
+  "children <18|call_threshold|flagged": {
+   "estimate": 0.21504887474426007,
+   "ci95": [
+    0.20421422556353339,
+    0.22593709150818578
+   ]
+  },
+  "children <18|nurse_1_2|missed": {
+   "estimate": 0.34782608695652173,
+   "ci95": [
+    0.22857142857142854,
+    0.47058823529411764
+   ]
+  },
+  "children <18|nurse_1_2|flagged": {
+   "estimate": 0.10638781541259378,
+   "ci95": [
+    0.09357000717437826,
+    0.1196095407955601
+   ]
+  },
+  "children <18|model_at_nurse_rate|missed": {
+   "estimate": 0.32608695652173914,
+   "ci95": [
+    0.19999999999999996,
+    0.46671874999999974
+   ]
+  },
+  "children <18|model_minus_nurse|missed": {
+   "estimate": -0.021739130434782594,
+   "ci95": [
+    -0.18611232996928476,
+    0.16227477477477417
+   ]
+  },
+  "adults >=18|rule|missed": {
+   "estimate": 0.027054108216432837,
+   "ci95": [
+    0.01774458353196453,
+    0.03743425490521956
+   ]
+  },
+  "adults >=18|rule|flagged": {
+   "estimate": 0.7067038277937557,
+   "ci95": [
+    0.6987388258082838,
+    0.7149018942097608
+   ]
+  },
+  "adults >=18|threshold_only|missed": {
+   "estimate": 0.027054108216432837,
+   "ci95": [
+    0.01774458353196453,
+    0.03743425490521956
+   ]
+  },
+  "adults >=18|threshold_only|flagged": {
+   "estimate": 0.7005663118569692,
+   "ci95": [
+    0.6927847080742857,
+    0.7089163410191607
+   ]
+  },
+  "adults >=18|call_threshold|missed": {
+   "estimate": 0.028056112224448926,
+   "ci95": [
+    0.018535183052035876,
+    0.039815821256038685
+   ]
+  },
+  "adults >=18|call_threshold|flagged": {
+   "estimate": 0.795831233136656,
+   "ci95": [
+    0.789570567961624,
+    0.8017533181675456
+   ]
+  },
+  "adults >=18|nurse_1_2|missed": {
+   "estimate": 0.3637274549098196,
+   "ci95": [
+    0.32131288155326665,
+    0.4057091028410344
+   ]
+  },
+  "adults >=18|nurse_1_2|flagged": {
+   "estimate": 0.18246508731876537,
+   "ci95": [
+    0.1707748685019173,
+    0.1939259662431346
+   ]
+  },
+  "adults >=18|model_at_nurse_rate|missed": {
+   "estimate": 0.3537074148296593,
+   "ci95": [
+    0.31165829416680896,
+    0.39190729938895824
+   ]
+  },
+  "adults >=18|model_minus_nurse|missed": {
+   "estimate": -0.01002004008016033,
+   "ci95": [
+    -0.048922481020700646,
+    0.030586655941562613
+   ]
+  },
+  "age >=65|rule|missed": {
+   "estimate": 0.005617977528089901,
+   "ci95": [
+    0.0,
+    0.012280701754386003
+   ]
+  },
+  "age >=65|rule|flagged": {
+   "estimate": 0.9882437619961613,
+   "ci95": [
+    0.9859006286880357,
+    0.99052762945729
+   ]
+  },
+  "age >=65|threshold_only|missed": {
+   "estimate": 0.005617977528089901,
+   "ci95": [
+    0.0,
+    0.012280701754386003
+   ]
+  },
+  "age >=65|threshold_only|flagged": {
+   "estimate": 0.9882437619961613,
+   "ci95": [
+    0.9859006286880357,
+    0.99052762945729
+   ]
+  },
+  "age >=65|call_threshold|missed": {
+   "estimate": 0.005617977528089901,
+   "ci95": [
+    0.0,
+    0.014599207355315634
+   ]
+  },
+  "age >=65|call_threshold|flagged": {
+   "estimate": 0.9929222648752399,
+   "ci95": [
+    0.9910550585090195,
+    0.9947225228709907
+   ]
+  },
+  "age >=65|nurse_1_2|missed": {
+   "estimate": 0.3707865168539326,
+   "ci95": [
+    0.32015791667597127,
+    0.4211460732176349
+   ]
+  },
+  "age >=65|nurse_1_2|flagged": {
+   "estimate": 0.24988003838771594,
+   "ci95": [
+    0.23309306745699374,
+    0.26625035973206634
+   ]
+  },
+  "age >=65|model_at_nurse_rate|missed": {
+   "estimate": 0.38951310861423216,
+   "ci95": [
+    0.335906599074538,
+    0.4444597069597068
+   ]
+  },
+  "age >=65|model_minus_nurse|missed": {
+   "estimate": 0.01872659176029956,
+   "ci95": [
+    -0.03369608481690556,
+    0.07087173937381057
+   ]
+  },
+  "female|rule|missed": {
+   "estimate": 0.042944785276073594,
+   "ci95": [
+    0.025110001993563662,
+    0.06306694625660143
+   ]
+  },
+  "female|rule|flagged": {
+   "estimate": 0.5706593697590255,
+   "ci95": [
+    0.5593269411533042,
+    0.5820093168429652
+   ]
+  },
+  "female|threshold_only|missed": {
+   "estimate": 0.042944785276073594,
+   "ci95": [
+    0.025110001993563662,
+    0.06306694625660143
+   ]
+  },
+  "female|threshold_only|flagged": {
+   "estimate": 0.5628916938829552,
+   "ci95": [
+    0.5514033371685003,
+    0.574104859178058
+   ]
+  },
+  "female|call_threshold|missed": {
+   "estimate": 0.05725971370143146,
+   "ci95": [
+    0.03838383838383841,
+    0.07993401688587112
+   ]
+  },
+  "female|call_threshold|flagged": {
+   "estimate": 0.6326242386794951,
+   "ci95": [
+    0.6205540404241746,
+    0.6436470021579993
+   ]
+  },
+  "female|nurse_1_2|missed": {
+   "estimate": 0.39877300613496935,
+   "ci95": [
+    0.34650475118779694,
+    0.45330866339508685
+   ]
+  },
+  "female|nurse_1_2|flagged": {
+   "estimate": 0.15270544620001766,
+   "ci95": [
+    0.14198745808899707,
+    0.16393879706956593
+   ]
+  },
+  "female|model_at_nurse_rate|missed": {
+   "estimate": 0.34355828220858897,
+   "ci95": [
+    0.288127581541091,
+    0.39147692103634274
+   ]
+  },
+  "female|model_minus_nurse|missed": {
+   "estimate": -0.05521472392638038,
+   "ci95": [
+    -0.11423573117605354,
+    -0.005597014925373231
+   ]
+  },
+  "male|rule|missed": {
+   "estimate": 0.023423423423423406,
+   "ci95": [
+    0.012323402188173013,
+    0.03620752123938033
+   ]
+  },
+  "male|rule|flagged": {
+   "estimate": 0.6608949514269895,
+   "ci95": [
+    0.6480495861972223,
+    0.673579207622239
+   ]
+  },
+  "male|threshold_only|missed": {
+   "estimate": 0.028828828828828867,
+   "ci95": [
+    0.015761821366024553,
+    0.043956569243376084
+   ]
+  },
+  "male|threshold_only|flagged": {
+   "estimate": 0.650475663160014,
+   "ci95": [
+    0.6375721059508365,
+    0.6630947123595119
+   ]
+  },
+  "male|call_threshold|missed": {
+   "estimate": 0.03423423423423422,
+   "ci95": [
+    0.018551161012211968,
+    0.05203379065040647
+   ]
+  },
+  "male|call_threshold|flagged": {
+   "estimate": 0.7247697186288821,
+   "ci95": [
+    0.7091295534409768,
+    0.7394085140902106
+   ]
+  },
+  "male|nurse_1_2|missed": {
+   "estimate": 0.3315315315315316,
+   "ci95": [
+    0.2859556820995296,
+    0.37729363659596216
+   ]
+  },
+  "male|nurse_1_2|flagged": {
+   "estimate": 0.1827150551165249,
+   "ci95": [
+    0.17159113260897496,
+    0.19372816879480734
+   ]
+  },
+  "male|model_at_nurse_rate|missed": {
+   "estimate": 0.3189189189189189,
+   "ci95": [
+    0.2720268481754585,
+    0.3657166491596639
+   ]
+  },
+  "male|model_minus_nurse|missed": {
+   "estimate": -0.012612612612612706,
+   "ci95": [
+    -0.0646502680040333,
+    0.03992921960072593
+   ]
+  },
+  "trauma complaints|rule|missed": {
+   "estimate": 0.1097560975609756,
+   "ci95": [
+    0.04998762376237628,
+    0.1769934550147493
+   ]
+  },
+  "trauma complaints|rule|flagged": {
+   "estimate": 0.5469054106656287,
+   "ci95": [
+    0.5259556979447026,
+    0.5675206887349813
+   ]
+  },
+  "trauma complaints|threshold_only|missed": {
+   "estimate": 0.1097560975609756,
+   "ci95": [
+    0.04998762376237628,
+    0.1769934550147493
+   ]
+  },
+  "trauma complaints|threshold_only|flagged": {
+   "estimate": 0.5469054106656287,
+   "ci95": [
+    0.5259556979447026,
+    0.5675206887349813
+   ]
+  },
+  "trauma complaints|call_threshold|missed": {
+   "estimate": 0.060975609756097615,
+   "ci95": [
+    0.012499999999999956,
+    0.11957608695652165
+   ]
+  },
+  "trauma complaints|call_threshold|flagged": {
+   "estimate": 0.6790579992214869,
+   "ci95": [
+    0.6514661939898531,
+    0.7053906575627672
+   ]
+  },
+  "trauma complaints|nurse_1_2|missed": {
+   "estimate": 0.30487804878048785,
+   "ci95": [
+    0.19275949953660793,
+    0.42666666666666664
+   ]
+  },
+  "trauma complaints|nurse_1_2|flagged": {
+   "estimate": 0.11716621253405994,
+   "ci95": [
+    0.10512919311174664,
+    0.13009995955852713
+   ]
+  },
+  "trauma complaints|model_at_nurse_rate|missed": {
+   "estimate": 0.4512195121951219,
+   "ci95": [
+    0.36361408199643497,
+    0.5579084073820915
+   ]
+  },
+  "trauma complaints|model_minus_nurse|missed": {
+   "estimate": 0.14634146341463405,
+   "ci95": [
+    -0.010214937038645257,
+    0.3033814535627933
+   ]
+  },
+  "medical complaints|rule|missed": {
+   "estimate": 0.02598752598752596,
+   "ci95": [
+    0.016393442622950838,
+    0.03672689373528828
+   ]
+  },
+  "medical complaints|rule|flagged": {
+   "estimate": 0.6218739133923556,
+   "ci95": [
+    0.6114043824316491,
+    0.6323761772100751
+   ]
+  },
+  "medical complaints|threshold_only|missed": {
+   "estimate": 0.029106029106029108,
+   "ci95": [
+    0.018803439217997424,
+    0.04073474209409536
+   ]
+  },
+  "medical complaints|threshold_only|flagged": {
+   "estimate": 0.6116297108620643,
+   "ci95": [
+    0.6010974730324556,
+    0.6223154820003027
+   ]
+  },
+  "medical complaints|call_threshold|missed": {
+   "estimate": 0.043659043659043606,
+   "ci95": [
+    0.030672167599860734,
+    0.059059606652604464
+   ]
+  },
+  "medical complaints|call_threshold|flagged": {
+   "estimate": 0.6752079599860914,
+   "ci95": [
+    0.6637745966863088,
+    0.6863828559554422
+   ]
+  },
+  "medical complaints|nurse_1_2|missed": {
+   "estimate": 0.36798336798336795,
+   "ci95": [
+    0.3259384033752285,
+    0.40958767832937415
+   ]
+  },
+  "medical complaints|nurse_1_2|flagged": {
+   "estimate": 0.1735362559178324,
+   "ci95": [
+    0.1625741468724558,
+    0.18474989199735598
+   ]
+  },
+  "medical complaints|model_at_nurse_rate|missed": {
+   "estimate": 0.31808731808731805,
+   "ci95": [
+    0.27623722888881064,
+    0.3596547923583519
+   ]
+  },
+  "medical complaints|model_minus_nurse|missed": {
+   "estimate": -0.0498960498960499,
+   "ci95": [
+    -0.09145028953782619,
+    -0.006255062952972706
+   ]
+  },
+  "observed_to_expected|ambulance": {
+   "estimate": 1.7739974933932714,
+   "ci95": [
+    1.605261589377213,
+    1.9551131772295636
+   ]
+  },
+  "matched|model_at_nurse_1_2|missed": {
+   "estimate": 0.3314176245210728,
+   "ci95": [
+    0.2879837194862785,
+    0.36711302083333336
+   ]
+  },
+  "matched|model_minus_nurse_1_2|missed": {
+   "estimate": -0.031609195402298784,
+   "ci95": [
+    -0.07656028855053792,
+    0.008937615581803927
+   ]
+  },
+  "matched|model_at_news2_ge5|missed": {
+   "estimate": 0.45881226053639845,
+   "ci95": [
+    0.4163831967213115,
+    0.5
+   ]
+  },
+  "matched|model_minus_news2_ge5|missed": {
+   "estimate": -0.27586206896551724,
+   "ci95": [
+    -0.31302033384308336,
+    -0.23992066763094186
+   ]
+  },
+  "logreg|auroc": {
+   "estimate": 0.8363326176846326,
+   "ci95": [
+    0.823118236454129,
+    0.8490101241804966
+   ]
+  },
+  "logreg|auroc_model_minus": {
+   "estimate": 0.013520627225260484,
+   "ci95": [
+    0.008532526521627146,
+    0.01827763055602725
+   ]
+  },
+  "logreg|missed_at_rule_rate": {
+   "estimate": 0.039272030651340994,
+   "ci95": [
+    0.02707799675884787,
+    0.05340860845281308
+   ]
+  },
+  "logreg|model_minus_missed_at_rule_rate": {
+   "estimate": -0.007662835249042099,
+   "ci95": [
+    -0.01757851968927105,
+    0.0019342359767891032
+   ]
+  },
+  "logreg|missed_at_nurse_rate": {
+   "estimate": 0.367816091954023,
+   "ci95": [
+    0.33032024813247063,
+    0.4032108057890146
+   ]
+  },
+  "logreg|model_minus_missed_at_nurse_rate": {
+   "estimate": -0.036398467432950166,
+   "ci95": [
+    -0.0592890620493997,
+    -0.019622894729862294
+   ]
+  },
+  "logreg_t95|missed": {
+   "estimate": 0.03256704980842917,
+   "ci95": [
+    0.0214146476264452,
+    0.045121656210007216
+   ]
+  },
+  "logreg_t95|flagged": {
+   "estimate": 0.6475955320399764,
+   "ci95": [
+    0.6367267641322277,
+    0.6582289586893302
+   ]
+  }
+ }
+}

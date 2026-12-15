@@ -1,0 +1,52 @@
+{
+ "script": "validation/v3_phase1_benchmark.py",
+ "smoke_test": false,
+ "registry": "models/registry/v3_phase1_20261130-232755",
+ "started": "2026-11-30 23:27:55",
+ "finished": "2026-12-01 02:50:40",
+ "runtime_min": 202.8,
+ "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU, 8151 MiB, 610.91",
+ "cpu_threads": 14,
+ "devices": {
+  "xgboost": "cuda",
+  "catboost": "GPU",
+  "lightgbm": "cpu (Windows pip build has no GPU learner)",
+  "random_forest": "cpu",
+  "logreg": "cpu"
+ },
+ "versions": {
+  "python": "3.12.10",
+  "xgboost": "2.0.0",
+  "lightgbm": "4.7.0",
+  "catboost": "1.2.10",
+  "optuna": "5.1.0",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1"
+ },
+ "platform": "Windows-11-10.0.26300-SP0",
+ "seed": 20261127,
+ "seeds": [
+  20261127,
+  20261128,
+  20261129,
+  20261130,
+  20261131
+ ],
+ "trials": 40,
+ "tune_frac": 0.3,
+ "max_rounds": 5000,
+ "patience": 200,
+ "rf_trees": 500,
+ "data_sha256": {
+  "ed2011-stata.dta": "0909d89620bb5b2818da1a4304d4582bef12994da36cb985385c51de29ce4ce8",
+  "ed2012-stata.dta": "f9025043520234cb064d439c14f2dffb90207755507fea313e4aab5ec0226c41",
+  "ED2013-stata.dta": "cb40dcdbd3e3baa6e7ba565cd54da25ac773a73cc97ba3413ff871217cdd80cb",
+  "ed2014-stata.dta": "3dc281d0a62a3a0c74ae9ef14482ea278f298310cd3af04509f215e06fd2b8bf",
+  "ED2015-stata.dta": "2ac9b9ca955af4745f5c5a16363cbc83f3e7874a2051233d710b640b5b97b27a",
+  "ED2016-stata.dta": "fa847d6c4e1bf3cd23a633b0b362f258d3be62a3710e1b51d925eb4a9e4672b5",
+  "ed2017-stata.dta": "9124ecea543cd29d87e2c5cbfc88835d0c79d21239010f4605a5fd88181a72da",
+  "ED2018-stata.dta": "dcdfe637e97c21fc9430b52cd4dbbaa401079cb549d8cc1fc79e58c1bba0ab48"
+ },
+ "complaint_rules_sha256": "9639e222c1697d1e812e8533d8f93d65f1108e48bc35746bde97f4f6256d3e00"
+}

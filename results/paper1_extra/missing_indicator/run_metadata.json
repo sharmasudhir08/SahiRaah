@@ -1,0 +1,36 @@
+{
+ "script": "validation/extra_analyses/p1_missing_indicator.py",
+ "post_hoc": true,
+ "data": "NHAMCS 2011-2018, comparison partition only",
+ "n": 97215,
+ "events": 1721,
+ "indicators": [
+  "hr",
+  "sbp",
+  "rr",
+  "spo2",
+  "temp_c"
+ ],
+ "seeds": [
+  20261127,
+  20261128,
+  20261129,
+  20261130,
+  20261131
+ ],
+ "folds": 5,
+ "params": {
+  "learning_rate": 0.05295423466416615,
+  "num_leaves": 18,
+  "min_child_samples": 22,
+  "subsample": 0.927332368109641,
+  "colsample_bytree": 0.8288870051702038,
+  "reg_lambda": 0.6589297114605868,
+  "is_unbalance": false,
+  "n_estimators": 142
+ },
+ "config_sha256": "166b79d7cab8848e0e2f006a5133eb0c4ac51551e80fa65a234c6828e71bd8a0",
+ "registry": "models/registry/v3_missind_20261213-102756",
+ "smoke_test": false,
+ "runtime_min": 1.3
+}

@@ -1,0 +1,73 @@
+{
+ "simulated_B1_mean_response_min_x1.0_FY2021-22": 10.756616919691165,
+ "CATS_official_average_response_min": "15-16 (FY 2021-22, cats.delhi.gov.in)",
+ "share_of_oracle_benefit_B3": -0.6199376297767267,
+ "timings": {
+  "jana2023": {
+   "chute": [
+    2.734,
+    6.835
+   ],
+   "scene": [
+    10.471,
+    20.942
+   ],
+   "handover": [
+    9.374,
+    18.747
+   ]
+  },
+  "assumed": {
+   "chute": [
+    2.0,
+    5.0
+   ],
+   "scene": [
+    15.0,
+    30.0
+   ],
+   "handover": [
+    15.0,
+    30.0
+   ]
+  }
+ },
+ "warmup_days": 14,
+ "demand_x1.0_calls_per_year": 559731,
+ "fleet_base": "318 vehicles, 74 ALS (per replication)",
+ "MID": {
+  "tdc_crit_median": 5.0,
+  "first_capable_crit": 0.02
+ },
+ "NI_margins": {
+  "tdc_crit_median": 5.0,
+  "ed_load_gini": 0.02
+ },
+ "note": "congestion 1.5 fixed a priori (not tuned): the B1 response time is a validation, not a calibration target (D-78/M18)",
+ "inputs": {
+  "backend": "graph",
+  "boundary": "OSM admin_level=4",
+  "bbox": [
+   76.8,
+   28.25,
+   77.65,
+   28.95
+  ],
+  "n_cells": 1967,
+  "n_hosp": 177,
+  "n_amb": 380,
+  "t95": 0.0042198233562316,
+  "paper1_registry": "models\\registry\\v3_final_20261203-191053",
+  "built": "2026-12-15 12:34:43",
+  "minutes": 3.1,
+  "geocode_summary": {
+   "matched": 328,
+   "district fallback": 52
+  },
+  "version": "v2 (D-114)",
+  "approximate_travel_times": false
+ },
+ "runtime_min": 58.3,
+ "smoke_test": false,
+ "n_jobs": 985
+}

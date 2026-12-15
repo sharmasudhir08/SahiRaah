@@ -1,0 +1,6 @@
+algorithm,auroc_seed_mean,auroc_seed_sd,auroc_seed_min,auroc_seed_max,auroc_of_seed_averaged_prediction,auprc_seed_mean
+lightgbm,0.8591,0.0005,0.8586,0.8599,0.8619,0.1523
+xgboost,0.8531,0.0006,0.8526,0.854,0.8549,0.1338
+random_forest,0.8528,0.0005,0.8521,0.8534,0.8544,0.1381
+logreg,0.8498,0.0005,0.8492,0.8504,0.8503,0.1409
+catboost,0.8488,0.0015,0.8464,0.8501,0.8515,0.1369

@@ -1,0 +1,542 @@
+{
+ "frozen": true,
+ "frozen_at": "2026-12-03 19:29:21",
+ "smoke_test": false,
+ "winner": "lightgbm",
+ "phase1_winner_rule": "highest mean OOF AUROC",
+ "params": {
+  "crit": {
+   "learning_rate": 0.05295423466416615,
+   "num_leaves": 18,
+   "min_child_samples": 22,
+   "subsample": 0.927332368109641,
+   "colsample_bytree": 0.8288870051702038,
+   "reg_lambda": 0.6589297114605868,
+   "is_unbalance": false,
+   "n_estimators": 142
+  },
+  "sev": {
+   "learning_rate": 0.01454555319977988,
+   "num_leaves": 22,
+   "min_child_samples": 13,
+   "subsample": 0.6103453030611198,
+   "colsample_bytree": 0.5885746730184764,
+   "reg_lambda": 0.658689201482938,
+   "is_unbalance": true,
+   "n_estimators": 464
+  },
+  "admit": {
+   "learning_rate": 0.030207147670310647,
+   "num_leaves": 16,
+   "min_child_samples": 18,
+   "subsample": 0.781429001053684,
+   "colsample_bytree": 0.6610372034235829,
+   "reg_lambda": 1.2169766037131935,
+   "is_unbalance": false,
+   "n_estimators": 326
+  },
+  "crit_vitals": {
+   "learning_rate": 0.05295423466416615,
+   "num_leaves": 18,
+   "min_child_samples": 22,
+   "subsample": 0.927332368109641,
+   "colsample_bytree": 0.8288870051702038,
+   "reg_lambda": 0.6589297114605868,
+   "is_unbalance": false,
+   "n_estimators": 142
+  },
+  "crit_call": {
+   "learning_rate": 0.05295423466416615,
+   "num_leaves": 18,
+   "min_child_samples": 22,
+   "subsample": 0.927332368109641,
+   "colsample_bytree": 0.8288870051702038,
+   "reg_lambda": 0.6589297114605868,
+   "is_unbalance": false,
+   "n_estimators": 142
+  },
+  "icu": {
+   "learning_rate": 0.05295423466416615,
+   "num_leaves": 18,
+   "min_child_samples": 22,
+   "subsample": 0.927332368109641,
+   "colsample_bytree": 0.8288870051702038,
+   "reg_lambda": 0.6589297114605868,
+   "is_unbalance": false,
+   "n_estimators": 142
+  },
+  "or_": {
+   "learning_rate": 0.05295423466416615,
+   "num_leaves": 18,
+   "min_child_samples": 22,
+   "subsample": 0.927332368109641,
+   "colsample_bytree": 0.8288870051702038,
+   "reg_lambda": 0.6589297114605868,
+   "is_unbalance": false,
+   "n_estimators": 142
+  },
+  "cath": {
+   "learning_rate": 0.05295423466416615,
+   "num_leaves": 18,
+   "min_child_samples": 22,
+   "subsample": 0.927332368109641,
+   "colsample_bytree": 0.8288870051702038,
+   "reg_lambda": 0.6589297114605868,
+   "is_unbalance": false,
+   "n_estimators": 142
+  },
+  "intub": {
+   "learning_rate": 0.05295423466416615,
+   "num_leaves": 18,
+   "min_child_samples": 22,
+   "subsample": 0.927332368109641,
+   "colsample_bytree": 0.8288870051702038,
+   "reg_lambda": 0.6589297114605868,
+   "is_unbalance": false,
+   "n_estimators": 142
+  }
+ },
+ "features": {
+  "crit": [
+   "age",
+   "hr",
+   "sbp",
+   "rr",
+   "spo2",
+   "temp_c",
+   "female",
+   "cc_poisoning",
+   "cc_burns",
+   "cc_trauma_injury",
+   "cc_seizure",
+   "cc_altered_consciousness",
+   "cc_neuro_deficit",
+   "cc_chest_cardiac",
+   "cc_respiratory",
+   "cc_gi_bleeding",
+   "cc_obstetric_gyn",
+   "cc_other_bleeding",
+   "cc_headache_dizziness",
+   "cc_abdominal_gi",
+   "cc_diabetes_metabolic",
+   "cc_psychiatric",
+   "cc_fever_infection",
+   "cc_urinary_renal",
+   "cc_skin_allergy",
+   "cc_eye_ent_dental",
+   "cc_musculoskeletal",
+   "cc_other"
+  ],
+  "crit_vitals": [
+   "age",
+   "hr",
+   "sbp",
+   "rr",
+   "spo2",
+   "temp_c",
+   "female"
+  ],
+  "crit_call": [
+   "age",
+   "female",
+   "cc_poisoning",
+   "cc_burns",
+   "cc_trauma_injury",
+   "cc_seizure",
+   "cc_altered_consciousness",
+   "cc_neuro_deficit",
+   "cc_chest_cardiac",
+   "cc_respiratory",
+   "cc_gi_bleeding",
+   "cc_obstetric_gyn",
+   "cc_other_bleeding",
+   "cc_headache_dizziness",
+   "cc_abdominal_gi",
+   "cc_diabetes_metabolic",
+   "cc_psychiatric",
+   "cc_fever_infection",
+   "cc_urinary_renal",
+   "cc_skin_allergy",
+   "cc_eye_ent_dental",
+   "cc_musculoskeletal",
+   "cc_other"
+  ],
+  "sev": [
+   "age",
+   "hr",
+   "sbp",
+   "rr",
+   "spo2",
+   "temp_c",
+   "female",
+   "cc_poisoning",
+   "cc_burns",
+   "cc_trauma_injury",
+   "cc_seizure",
+   "cc_altered_consciousness",
+   "cc_neuro_deficit",
+   "cc_chest_cardiac",
+   "cc_respiratory",
+   "cc_gi_bleeding",
+   "cc_obstetric_gyn",
+   "cc_other_bleeding",
+   "cc_headache_dizziness",
+   "cc_abdominal_gi",
+   "cc_diabetes_metabolic",
+   "cc_psychiatric",
+   "cc_fever_infection",
+   "cc_urinary_renal",
+   "cc_skin_allergy",
+   "cc_eye_ent_dental",
+   "cc_musculoskeletal",
+   "cc_other"
+  ],
+  "admit": [
+   "age",
+   "hr",
+   "sbp",
+   "rr",
+   "spo2",
+   "temp_c",
+   "female",
+   "cc_poisoning",
+   "cc_burns",
+   "cc_trauma_injury",
+   "cc_seizure",
+   "cc_altered_consciousness",
+   "cc_neuro_deficit",
+   "cc_chest_cardiac",
+   "cc_respiratory",
+   "cc_gi_bleeding",
+   "cc_obstetric_gyn",
+   "cc_other_bleeding",
+   "cc_headache_dizziness",
+   "cc_abdominal_gi",
+   "cc_diabetes_metabolic",
+   "cc_psychiatric",
+   "cc_fever_infection",
+   "cc_urinary_renal",
+   "cc_skin_allergy",
+   "cc_eye_ent_dental",
+   "cc_musculoskeletal",
+   "cc_other"
+  ],
+  "icu": [
+   "age",
+   "hr",
+   "sbp",
+   "rr",
+   "spo2",
+   "temp_c",
+   "female",
+   "cc_poisoning",
+   "cc_burns",
+   "cc_trauma_injury",
+   "cc_seizure",
+   "cc_altered_consciousness",
+   "cc_neuro_deficit",
+   "cc_chest_cardiac",
+   "cc_respiratory",
+   "cc_gi_bleeding",
+   "cc_obstetric_gyn",
+   "cc_other_bleeding",
+   "cc_headache_dizziness",
+   "cc_abdominal_gi",
+   "cc_diabetes_metabolic",
+   "cc_psychiatric",
+   "cc_fever_infection",
+   "cc_urinary_renal",
+   "cc_skin_allergy",
+   "cc_eye_ent_dental",
+   "cc_musculoskeletal",
+   "cc_other"
+  ],
+  "or_": [
+   "age",
+   "hr",
+   "sbp",
+   "rr",
+   "spo2",
+   "temp_c",
+   "female",
+   "cc_poisoning",
+   "cc_burns",
+   "cc_trauma_injury",
+   "cc_seizure",
+   "cc_altered_consciousness",
+   "cc_neuro_deficit",
+   "cc_chest_cardiac",
+   "cc_respiratory",
+   "cc_gi_bleeding",
+   "cc_obstetric_gyn",
+   "cc_other_bleeding",
+   "cc_headache_dizziness",
+   "cc_abdominal_gi",
+   "cc_diabetes_metabolic",
+   "cc_psychiatric",
+   "cc_fever_infection",
+   "cc_urinary_renal",
+   "cc_skin_allergy",
+   "cc_eye_ent_dental",
+   "cc_musculoskeletal",
+   "cc_other"
+  ],
+  "cath": [
+   "age",
+   "hr",
+   "sbp",
+   "rr",
+   "spo2",
+   "temp_c",
+   "female",
+   "cc_poisoning",
+   "cc_burns",
+   "cc_trauma_injury",
+   "cc_seizure",
+   "cc_altered_consciousness",
+   "cc_neuro_deficit",
+   "cc_chest_cardiac",
+   "cc_respiratory",
+   "cc_gi_bleeding",
+   "cc_obstetric_gyn",
+   "cc_other_bleeding",
+   "cc_headache_dizziness",
+   "cc_abdominal_gi",
+   "cc_diabetes_metabolic",
+   "cc_psychiatric",
+   "cc_fever_infection",
+   "cc_urinary_renal",
+   "cc_skin_allergy",
+   "cc_eye_ent_dental",
+   "cc_musculoskeletal",
+   "cc_other"
+  ],
+  "intub": [
+   "age",
+   "hr",
+   "sbp",
+   "rr",
+   "spo2",
+   "temp_c",
+   "female",
+   "cc_poisoning",
+   "cc_burns",
+   "cc_trauma_injury",
+   "cc_seizure",
+   "cc_altered_consciousness",
+   "cc_neuro_deficit",
+   "cc_chest_cardiac",
+   "cc_respiratory",
+   "cc_gi_bleeding",
+   "cc_obstetric_gyn",
+   "cc_other_bleeding",
+   "cc_headache_dizziness",
+   "cc_abdominal_gi",
+   "cc_diabetes_metabolic",
+   "cc_psychiatric",
+   "cc_fever_infection",
+   "cc_urinary_renal",
+   "cc_skin_allergy",
+   "cc_eye_ent_dental",
+   "cc_musculoskeletal",
+   "cc_other"
+  ]
+ },
+ "outcomes": {
+  "crit": "ICU (ADMIT=1) | ED death | in-hospital death (HDSTAT=2) | intubation | CPR (D-46)",
+  "sev": "IMMEDR 1 critical, 2 high, 3 medium, 4-5 low",
+  "admit": "ADMITHOS=1",
+  "icu": "ADMIT=1",
+  "or_": "ADMIT=3",
+  "cath": "ADMIT=5",
+  "intub": "ENDOINT=1"
+ },
+ "thresholds": {
+  "crit_t90": 0.008413461538461538,
+  "crit_t95": 0.0042198233562316,
+  "crit_t962": 0.004119621605126641,
+  "crit_call_t90": 0.006496881496881497,
+  "crit_call_t95": 0.0050782903089293275,
+  "icu_t90": 0.006812375816065853,
+  "cath_t90": 0.0011625480668912272
+ },
+ "als_rule": "ALS if calibrated P(crit) >= crit_t95 OR argmax severity in {high, critical}; else BLS",
+ "recalibration": "isotonic on 5-fold OOF (seed 0) of development data; final model = mean of seed models refit on all development data (D-47)",
+ "seeds": [
+  20261127,
+  20261128,
+  20261129,
+  20261130,
+  20261131
+ ],
+ "development_flow": {
+  "triaged_1_5": 142288,
+  "excluded_left_unseen_or_AMA": 3410,
+  "analysed": 138878,
+  "critical_events": 2458
+ },
+ "dev_oof_summary": {
+  "crit": {
+   "oof_auroc": 0.8644379422710868,
+   "oof_auprc": 0.16420339146533172,
+   "oof_brier_raw": 0.015924280136403117,
+   "oof_brier_recal": 0.0158714069494759,
+   "events": 2458,
+   "t90": {
+    "threshold": 0.008413461538461538,
+    "dev_sensitivity": 0.9141578519121237,
+    "dev_specificity": 0.5961076088550066
+   },
+   "t95": {
+    "threshold": 0.0042198233562316,
+    "dev_sensitivity": 0.9556550040683482,
+    "dev_specificity": 0.45120216976982847
+   },
+   "t962": {
+    "threshold": 0.004119621605126641,
+    "dev_sensitivity": 0.9666395443449959,
+    "dev_specificity": 0.40335727899135027
+   }
+  },
+  "crit_vitals": {
+   "oof_auroc": 0.8347083934897362,
+   "oof_auprc": 0.139975728318255,
+   "oof_brier_raw": 0.016211924070503245,
+   "oof_brier_recal": 0.016159688756297266,
+   "events": 2458
+  },
+  "crit_call": {
+   "oof_auroc": 0.8241709420805823,
+   "oof_auprc": 0.08624137582056847,
+   "oof_brier_raw": 0.016686957489586488,
+   "oof_brier_recal": 0.01665951989815325,
+   "events": 2458,
+   "t90": {
+    "threshold": 0.006496881496881497,
+    "dev_sensitivity": 0.9214808787632222,
+    "dev_specificity": 0.4754874651810585
+   },
+   "t95": {
+    "threshold": 0.0050782903089293275,
+    "dev_sensitivity": 0.9544344995931652,
+    "dev_specificity": 0.3728338953232664
+   }
+  },
+  "sev": {
+   "oof_accuracy": 0.6097942078658967,
+   "oof_logloss": 0.8807542259551264
+  },
+  "admit": {
+   "oof_auroc": 0.8206841515944109,
+   "oof_auprc": 0.39367909872679063,
+   "oof_brier_raw": 0.07908753068000539,
+   "oof_brier_recal": 0.07894822307045843,
+   "events": 14916
+  },
+  "icu": {
+   "oof_auroc": 0.8544130181551214,
+   "oof_auprc": 0.11325297872224745,
+   "oof_brier_raw": 0.013524836602925886,
+   "oof_brier_recal": 0.013448005153909157,
+   "events": 2014,
+   "t90": {
+    "threshold": 0.006812375816065853,
+    "dev_sensitivity": 0.9036742800397219,
+    "dev_specificity": 0.5933846738368015
+   }
+  },
+  "or_": {
+   "oof_auroc": 0.7541897717143706,
+   "oof_auprc": 0.020051027581600815,
+   "oof_brier_raw": 0.0062464363769382915,
+   "oof_brier_recal": 0.006234276281672408,
+   "events": 878
+  },
+  "cath": {
+   "oof_auroc": 0.9036899252995471,
+   "oof_auprc": 0.025993892091511126,
+   "oof_brier_raw": 0.0018074228876233877,
+   "oof_brier_recal": 0.0017940780109271695,
+   "events": 254,
+   "t90": {
+    "threshold": 0.0011625480668912272,
+    "dev_sensitivity": 0.9606299212598425,
+    "dev_specificity": 0.6089782433056325
+   }
+  },
+  "intub": {
+   "oof_auroc": 0.8986133662651825,
+   "oof_auprc": 0.06513563545361516,
+   "oof_brier_raw": 0.0022871521686402435,
+   "oof_brier_recal": 0.0022670103431234856,
+   "events": 329
+  }
+ },
+ "tuning_seconds": {
+  "sev": 577,
+  "admit": 167
+ },
+ "final_models": {
+  "crit": {
+   "file": "crit/final_model.joblib",
+   "sha256": "845c04f94999572c23dc98331905324ea884f71ec48529f1005d3221078bf584"
+  },
+  "crit_vitals": {
+   "file": "crit_vitals/final_model.joblib",
+   "sha256": "13e9d8b1fd5919798e48420b9bd9919fb03ec16402f2d8691a660248e21ab71f"
+  },
+  "crit_call": {
+   "file": "crit_call/final_model.joblib",
+   "sha256": "dbe9ca1623c08ae9cc77f9711765c6cd96450e8645cc02eb346c6e3f6890ce34"
+  },
+  "sev": {
+   "file": "sev/final_model.joblib",
+   "sha256": "d44e81f65944cf22c55eb81ca02d937aeafbbd07975aa2d9c0f624f48e9a6c06"
+  },
+  "admit": {
+   "file": "admit/final_model.joblib",
+   "sha256": "678951af7aa7cde1dbdaa1001926b6db8d3142b69f6f07fb4c51fc4469f3ee5c"
+  },
+  "icu": {
+   "file": "icu/final_model.joblib",
+   "sha256": "b7a26d93acab1a93cca93441f932dea9afe4165e3e8648fd6acda2d28fb5ac8a"
+  },
+  "or_": {
+   "file": "or_/final_model.joblib",
+   "sha256": "f26f02d92e958be8cbb352c050e454f88926d5dc26384a02523736eb8a374f42"
+  },
+  "cath": {
+   "file": "cath/final_model.joblib",
+   "sha256": "d61cec129f10c08f98807e484541ad4c9cc1b50c79d86a0357056bcf0e9612d8"
+  },
+  "intub": {
+   "file": "intub/final_model.joblib",
+   "sha256": "848b6b62d87a3892f590775dc6aff32252a80718266fd75d10b14262fcf11b4a"
+  }
+ },
+ "dev_imputer_sha256": "272a7c85650f98c1befa532ec5b98375cf03eb321b9b5f82405149fac41aae6d",
+ "versions": {
+  "python": "3.12.10",
+  "sklearn": "1.9.1",
+  "xgboost": "2.0.0",
+  "lightgbm": "4.7.0",
+  "catboost": "1.2.10",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1"
+ },
+ "platform": "Windows-11-10.0.26300-SP0",
+ "data_sha256": {
+  "ED2013-stata.dta": "cb40dcdbd3e3baa6e7ba565cd54da25ac773a73cc97ba3413ff871217cdd80cb",
+  "ED2015-stata.dta": "2ac9b9ca955af4745f5c5a16363cbc83f3e7874a2051233d710b640b5b97b27a",
+  "ED2016-stata.dta": "fa847d6c4e1bf3cd23a633b0b362f258d3be62a3710e1b51d925eb4a9e4672b5",
+  "ED2018-stata.dta": "dcdfe637e97c21fc9430b52cd4dbbaa401079cb549d8cc1fc79e58c1bba0ab48",
+  "ed2011-stata.dta": "0909d89620bb5b2818da1a4304d4582bef12994da36cb985385c51de29ce4ce8",
+  "ed2012-stata.dta": "f9025043520234cb064d439c14f2dffb90207755507fea313e4aab5ec0226c41",
+  "ed2014-stata.dta": "3dc281d0a62a3a0c74ae9ef14482ea278f298310cd3af04509f215e06fd2b8bf",
+  "ed2017-stata.dta": "9124ecea543cd29d87e2c5cbfc88835d0c79d21239010f4605a5fd88181a72da"
+ },
+ "dev_oof_predictions": {
+  "file": "dev_oof_predictions.csv.gz",
+  "sha256": "62c07cc5e2e006319acba9ef3505a1d8022faf22a7f735c32dab2eb3dcfab8b5"
+ }
+}

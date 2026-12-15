@@ -1,0 +1,1 @@
+capacitor.config.json is the STRICT configuration (no cleartext). For an emulator test against a local http server, copy capacitor.config.test.json over it, then restore it before any release build.

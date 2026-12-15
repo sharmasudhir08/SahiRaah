@@ -1,0 +1,1 @@
+STOPPED BY THE PI's INSTRUCTION (2026-11-27, ~19:05): 'You will not run any experiments without my approval.' The run was stopped during fold 3 of 3. Saved models are valid but the diagnostic is incomplete; no MANIFEST, not read-only. Kept, not deleted (D-36). Not to be used for any decision or paper.

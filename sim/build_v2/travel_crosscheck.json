@@ -1,0 +1,66 @@
+{
+ "assumption": {
+  "circuity": 1.35,
+  "speed_kmh": 30.0
+ },
+ "amb_cell": {
+  "shape": [
+   380,
+   1967
+  ],
+  "graph_median_min": 27.35070808412469,
+  "circuity_median_min": 52.39247110547738,
+  "ratio_graph_over_circuity_p10_p50_p90": [
+   0.43306457957512057,
+   0.5189556568795712,
+   0.6880777350467425
+  ],
+  "unreachable_share": 0.0,
+  "implied_graph_circuity_at_30kmh_median": 0.7005901367874213
+ },
+ "hosp_cell": {
+  "shape": [
+   177,
+   1967
+  ],
+  "graph_median_min": 25.971573112345375,
+  "circuity_median_min": 50.08402158375161,
+  "ratio_graph_over_circuity_p10_p50_p90": [
+   0.4382412121939353,
+   0.5189403784665395,
+   0.6761978398898867
+  ],
+  "unreachable_share": 0.0,
+  "implied_graph_circuity_at_30kmh_median": 0.7005695109298286
+ },
+ "hosp_hosp": {
+  "shape": [
+   177,
+   177
+  ],
+  "graph_median_min": 20.631267161392007,
+  "circuity_median_min": 41.72398810183536,
+  "ratio_graph_over_circuity_p10_p50_p90": [
+   0.4221466678214555,
+   0.504738061953055,
+   0.6425571129844676
+  ],
+  "unreachable_share": 0.0,
+  "implied_graph_circuity_at_30kmh_median": 0.6813963836366242
+ },
+ "hosp_amb": {
+  "shape": [
+   177,
+   380
+  ],
+  "graph_median_min": 21.31038327010502,
+  "circuity_median_min": 41.800161442196156,
+  "ratio_graph_over_circuity_p10_p50_p90": [
+   0.4161997908858671,
+   0.5079702722046233,
+   0.6644429741306481
+  ],
+  "unreachable_share": 0.0,
+  "implied_graph_circuity_at_30kmh_median": 0.6857598674762415
+ }
+}

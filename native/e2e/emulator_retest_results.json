@@ -1,0 +1,87 @@
+[
+ {
+  "name": "E1 SOS with GPS: alert reaches the server, ambulance assigned, step 1",
+  "ok": true,
+  "note": "{\"net\":1,\"s\":1,\"noamb\":0,\"amb\":\"C060\",\"h\":\"Ram Manohar Lohia Hospital\"}"
+ },
+ {
+  "name": "E2 no GPS fix: no alert sent, 'location was not found, call 108' shown, no steps",
+  "ok": true,
+  "note": "incidents [(1,)] -> [(1,)]"
+ },
+ {
+  "name": "E3 no ambulance free: phone says call 108 and shows no 'Ambulance assigned' step",
+  "ok": true,
+  "note": "{\"net\":1,\"noamb\":1,\"s\":1}"
+ },
+ {
+  "name": "E3b server marked the incident no_ambulance and still chose a hospital",
+  "ok": true,
+  "note": "no_ambulance / Ram Manohar Lohia Hospital"
+ },
+ {
+  "name": "E4 low severity: server requests no ambulance (hospital notified), phone type 2",
+  "ok": true,
+  "note": "{\"type\":2,\"net\":1,\"s\":0,\"sev\":\"low\",\"amb\":\"\"} | server hospital_notified"
+ },
+ {
+  "name": "E4b after 7 s with no hospital reply the step is still 0 (no 4-second timer)",
+  "ok": true,
+  "note": "step 0"
+ },
+ {
+  "name": "E4c after the hospital accepts, the step moves to 'Hospital is ready'",
+  "ok": true,
+  "note": "{\"s\":1}"
+ },
+ {
+  "name": "E5 medium severity: an ambulance is assigned and the phone shows the ambulance steps",
+  "ok": true,
+  "note": "{\"type\":1,\"s\":1,\"amb\":\"C060\"} | C060"
+ },
+ {
+  "name": "E6 decline: same ambulance, new hospital, with no other ambulance free",
+  "ok": true,
+  "note": "Ram Manohar Lohia Hospital -> Kalawati Saran Children's Hospital (LHMC); crew C060"
+ },
+ {
+  "name": "E6b the phone shows the new hospital",
+  "ok": true,
+  "note": "Kalawati Saran Children's Hospital (LHMC)"
+ },
+ {
+  "name": "E7 no position lookup after refusal or in silent mode; lookup still works in demo mode",
+  "ok": true,
+  "note": "lookups 0, 0, 3"
+ },
+ {
+  "name": "E8 expired queued alert: removed from the queue, remembered, warning shown",
+  "ok": true,
+  "note": "{\"bar\":true,\"txt\":\"An earlier alert was never sent. If you still need help, call 108.\",\"mem\":\"[{\\\"id\\\":\\\"OLD1\\\",\\\"ts\\\":\\\"2026-12-15T20:55:26.174Z\\\"}]\",\"queued\":0}"
+ },
+ {
+  "name": "E8b the warning comes back from storage (as after reopening the app)",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "name": "E9 a new case clears AVPU, GCS, red flags and the chosen condition",
+  "ok": true,
+  "note": "{\"AV\":\"\",\"GC\":0,\"fl\":[0,0,0],\"sel\":null}"
+ },
+ {
+  "name": "E10 tracking: id alone refused (403), id with the phone's key accepted",
+  "ok": true,
+  "note": "403 200 keylen 24"
+ },
+ {
+  "name": "E11a erase button during a running ambulance job: asks twice, server refuses, phone explains",
+  "ok": true,
+  "note": "Ambulance #C060 ETA 3 min • 1.9 km (demo simulation) 🏥 Kalawati Saran Children's Hospital (LHMC) · 3.2 km · ~6 min Hosp"
+ },
+ {
+  "name": "E11b erase button after a low-severity alert: server record scrubbed, phone confirms, button gone",
+  "ok": true,
+  "note": "[('', '{\"scrubbed\": \"2026-12-15T21:35:38.602813\", \"emergency\": false, \"hosp\": \"Ram Manohar Lohia Hospital\"}')]"
+ }
+]

@@ -1,0 +1,16 @@
+# Sanjeevani: Python dependencies (updated 2026-11-27). Exact tested versions: requirements-lock.txt
+# Python 3.12 (64-bit, Windows). Create the environment:  py -3.12 -m venv .venv ; .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+#
+# GPU: the xgboost 2.0.0 Windows wheel already contains CUDA support, so no separate CUDA toolkit install is needed.
+#      Tested on an NVIDIA GeForce RTX 3050 Laptop GPU (4 GB), driver 610.91. Training scripts use device="cuda" automatically
+#      and fall back to CPU when no GPU is usable (force one with:  $env:SANJEEVANI_DEVICE = "cpu"  or  "cuda").
+xgboost==2.0.0          # must stay 2.0.0: the deployed v1 model (triage_models.joblib) was saved with this version
+scikit-learn>=1.6
+numpy>=1.26
+scipy>=1.11             # statistics (DeLong test, bootstrap)
+pandas>=2.2
+joblib>=1.3
+matplotlib>=3.9         # ml_backend.py uses boxplot(tick_labels=...), available from 3.9
+openpyxl>=3.1           # reads the KTAS .xlsx dataset
+lxml>=5.0               # reads the CATS ambulance HTML tables
+edge-tts>=6.1           # server: neural Hindi/English voice (optional at runtime)

@@ -1,0 +1,8 @@
+{
+ "n_folds": 25,
+ "frozen_own_imputer_mean": 0.6784287039178334,
+ "frozen_own_imputer_sd": 0.011672680664443507,
+ "frozen_fold_imputer_mean": 0.7437616807371435,
+ "frozen_fold_imputer_sd": 0.012175652914549667,
+ "frozen_fold_imputer_auprc_mean": 0.43317189227334585
+}

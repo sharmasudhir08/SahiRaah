@@ -1,0 +1,17 @@
+{
+  "name": "sahiraah-native",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Capacitor wrapper that packages the SahiRaah web app as an Android (and iOS) app. Research prototype, not for clinical use.",
+  "scripts": {
+    "prepare-web": "node copy_web.js",
+    "add-android": "npx cap add android",
+    "sync": "node copy_web.js && npx cap sync",
+    "open-android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}

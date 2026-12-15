@@ -1,0 +1,7169 @@
+{
+ "rfv": {
+  "10050": {
+   "text": "Chills",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10100": {
+   "text": "Fever",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.25
+  },
+  "10120": {
+   "text": "Other symptoms of body temperature",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.128
+  },
+  "10121": {
+   "text": "Feeling cold",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "10122": {
+   "text": "Feeling hot",
+   "k": 15,
+   "how": "none",
+   "c": 0.078
+  },
+  "10123": {
+   "text": "Feeling hot and cold",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.147
+  },
+  "10150": {
+   "text": "Tiredness, exhaustion",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10200": {
+   "text": "General weakness",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.241
+  },
+  "10250": {
+   "text": "General ill feeling",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10300": {
+   "text": "Fainting (syncope)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10350": {
+   "text": "Symptoms of fluid abnormalities",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.141
+  },
+  "10351": {
+   "text": "Edema",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10352": {
+   "text": "Excessive sweating, perspiration",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.167
+  },
+  "10353": {
+   "text": "Excessive thirst",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10400": {
+   "text": "Weight gain",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10450": {
+   "text": "Weight loss",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10451": {
+   "text": "Recent weight loss",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10452": {
+   "text": "Underweight",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10460": {
+   "text": "Symptoms of face, not elsewhere class...",
+   "k": 15,
+   "how": "none",
+   "c": 0.117
+  },
+  "10500": {
+   "text": "Chest pain and related symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.247
+  },
+  "10501": {
+   "text": "Chest pain",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.211
+  },
+  "10502": {
+   "text": "Chest discomfort, pressure, tightness",
+   "k": 0,
+   "how": "tfidf",
+   "c": 0.265
+  },
+  "10503": {
+   "text": "Burning sensation in the chest",
+   "k": 3,
+   "how": "keyword",
+   "c": 0.133
+  },
+  "10550": {
+   "text": "Pain, specified site not referable to...",
+   "k": 15,
+   "how": "none",
+   "c": 0.106
+  },
+  "10551": {
+   "text": "Rib pain",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "10552": {
+   "text": "Side pain, flank pain",
+   "k": 15,
+   "how": "none",
+   "c": 0.108
+  },
+  "10553": {
+   "text": "Groin pain",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "10554": {
+   "text": "Facial pain",
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "10600": {
+   "text": "Pain and related symptoms, generalize...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.171
+  },
+  "10601": {
+   "text": "Pain, unspecified",
+   "k": 15,
+   "how": "none",
+   "c": 0.117
+  },
+  "10602": {
+   "text": "Cramps, spasms, site unspecified",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10603": {
+   "text": "Stiffness, site unspecified",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10650": {
+   "text": "Tumor or mass, site unspecified",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10651": {
+   "text": "Internal mass, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10660": {
+   "text": "Lesion, Internal, NOS (excludes brain and skin)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10700": {
+   "text": "Bleeding, multiple or unspecified sites",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.218
+  },
+  "10750": {
+   "text": "Symptoms of growth and developmental ...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "10751": {
+   "text": "Lack of growth",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10752": {
+   "text": "Excessive growth",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10800": {
+   "text": "General symptoms of infants, NEC",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.155
+  },
+  "10801": {
+   "text": "Infant crying too much, fussy, fidget...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10802": {
+   "text": "Infant regurgitation, spitting up",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10803": {
+   "text": "Infant feeding problem",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10850": {
+   "text": "General or unspecified nonviral infec...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10900": {
+   "text": "Allergy, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10950": {
+   "text": "Disorders of motor functions",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "10960": {
+   "text": "Dyslexia, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11000": {
+   "text": "Anxiety and nervousness",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11050": {
+   "text": "Fears and phobias",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11100": {
+   "text": "Depression",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11150": {
+   "text": "Anger",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11200": {
+   "text": "Problems with identity and self-esteem",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11230": {
+   "text": "Transgender",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11250": {
+   "text": "Restlessness",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11300": {
+   "text": "Behavioral disturbances",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11301": {
+   "text": "Antisocial behavior",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11302": {
+   "text": "Hostile behavior",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11303": {
+   "text": "Hysterical behavior",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11304": {
+   "text": "Temper problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11305": {
+   "text": "Obsessions and compulsions",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11350": {
+   "text": "Disturbances of sleep",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11351": {
+   "text": "Insomnia",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11352": {
+   "text": "Sleepiness (hypersomnia)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11353": {
+   "text": "Nightmares",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11354": {
+   "text": "Sleepwalking",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11355": {
+   "text": "Sleep apnea",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11400": {
+   "text": "Smoking problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11450": {
+   "text": "Alcohol-related problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11500": {
+   "text": "Abnormal drug usage",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11501": {
+   "text": "Substance abuse, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11550": {
+   "text": "Delusions or hallucinations",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11600": {
+   "text": "Psychosexual disorders",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11601": {
+   "text": "Frigidity, loss of sex drive, lack of...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11602": {
+   "text": "Homosexuality, concerns with",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11603": {
+   "text": "Impotence",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11604": {
+   "text": "Premature ejaculation",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11605": {
+   "text": "Masturbation excessive, concerns about",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11606": {
+   "text": "Orgasm, problem with",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11607": {
+   "text": "Preoccupation with sex",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11650": {
+   "text": "Oth symptoms/problems relat to psycho...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.142
+  },
+  "11651": {
+   "text": "Nailbiting",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "11652": {
+   "text": "Thumbsucking",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12000": {
+   "text": "Abnormal involuntary movements",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12050": {
+   "text": "Convulsions",
+   "k": 6,
+   "how": "keyword",
+   "c": 0
+  },
+  "12070": {
+   "text": "Symptoms of head, NEC",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.186
+  },
+  "12100": {
+   "text": "Headache, pain in head",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.131
+  },
+  "12101": {
+   "text": "Tension headache",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12150": {
+   "text": "Memory, disturbances of",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12200": {
+   "text": "Disturbances of sensation",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12201": {
+   "text": "Loss of feeling (anesthesia)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12202": {
+   "text": "Increased sensation (hyperesthesia)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12203": {
+   "text": "Abnormal sensation (paresthesia)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12204": {
+   "text": "Other disturbances of sense, includin...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12250": {
+   "text": "Vertigo - dizziness",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12300": {
+   "text": "Weakness (neurologic)",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.237
+  },
+  "12350": {
+   "text": "Disorders of speech, speech disturbance",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.213
+  },
+  "12351": {
+   "text": "Stuttering, stammering",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12352": {
+   "text": "Slurring",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12400": {
+   "text": "Other symptoms referable to the nervo...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.13
+  },
+  "12600": {
+   "text": "Abnormal pulsations and palpitations",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12601": {
+   "text": "Increased heartbeat",
+   "k": 0,
+   "how": "keyword",
+   "c": 0
+  },
+  "12602": {
+   "text": "Decreased heartbeat",
+   "k": 0,
+   "how": "keyword",
+   "c": 0
+  },
+  "12603": {
+   "text": "Irregular heartbeat",
+   "k": 0,
+   "how": "keyword",
+   "c": 0
+  },
+  "12650": {
+   "text": "Heart pain",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.24
+  },
+  "12700": {
+   "text": "Other symptoms of the heart",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.245
+  },
+  "12750": {
+   "text": "Symptoms of lymph glands (or nodes)",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.156
+  },
+  "12751": {
+   "text": "Swollen or enlarged glands",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.217
+  },
+  "12752": {
+   "text": "Sore glands",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.128
+  },
+  "12800": {
+   "text": "Other symptoms ref to the cardiovas/l...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "12801": {
+   "text": "Poor circulation",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12802": {
+   "text": "Pallor, paleness",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "12803": {
+   "text": "Flushed, blushing",
+   "k": 13,
+   "how": "keyword",
+   "c": 0
+  },
+  "13050": {
+   "text": "Vision dysfunctions",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13051": {
+   "text": "Blindness and half vision",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13052": {
+   "text": "Diminished vision",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13053": {
+   "text": "Extraneous vision",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13054": {
+   "text": "Double vision (diplopia)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13100": {
+   "text": "Discharge from eye",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13101": {
+   "text": "Discharge from eye--bleeding",
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.253
+  },
+  "13102": {
+   "text": "Discharge from eye--tearing, watering...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13103": {
+   "text": "Discharge from eye--pus, matter, whit...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13150": {
+   "text": "Eye infection and inflammation",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13151": {
+   "text": "Pinkeye",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13200": {
+   "text": "Abnormal sensations of the eye",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13201": {
+   "text": "Eye pain",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "13202": {
+   "text": "Eye itching",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13203": {
+   "text": "Eye burning",
+   "k": 3,
+   "how": "keyword",
+   "c": 0
+  },
+  "13204": {
+   "text": "Eye strain",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13250": {
+   "text": "Abnormal eye movements",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13251": {
+   "text": "Abnormal retraction of eye",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13252": {
+   "text": "Cross-eyed",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13253": {
+   "text": "Pupils unequal",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13254": {
+   "text": "Deviation of eyes",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13300": {
+   "text": "Abnormal appearance of eyes",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13301": {
+   "text": "Abnormal color of eyes",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13302": {
+   "text": "Protrusion (exophthalmos) of eyes",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13303": {
+   "text": "Cloudy, dull, hazy appearance of eyes",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13350": {
+   "text": "Other and unspecified symptoms refera...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.135
+  },
+  "13351": {
+   "text": "Contact lens problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13352": {
+   "text": "Allergy problems referable to eye",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13353": {
+   "text": "Swelling of eyes",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "13400": {
+   "text": "Symptoms of eyelids",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.149
+  },
+  "13401": {
+   "text": "Infection, inflammation, swelling of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0.122
+  },
+  "13402": {
+   "text": "Itching of eyelids",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13403": {
+   "text": "Mass or growth of eyelids",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13404": {
+   "text": "Abnormal movement of eyelids",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13450": {
+   "text": "Hearing dysfunctions",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13451": {
+   "text": "Diminished hearing",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13452": {
+   "text": "Heightened or acute hearing",
+   "k": 14,
+   "how": "keyword",
+   "c": 0
+  },
+  "13453": {
+   "text": "Extraneous hearing",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13500": {
+   "text": "Discharge from ear",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13501": {
+   "text": "Bleeding of ear",
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.291
+  },
+  "13502": {
+   "text": "Pus (purulent drainage) from ear",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13503": {
+   "text": "Swimmer's ear",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13550": {
+   "text": "Earache, or ear infection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13551": {
+   "text": "Earache, pain",
+   "k": 15,
+   "how": "none",
+   "c": 0.12
+  },
+  "13552": {
+   "text": "Ear infection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13600": {
+   "text": "Plugged feeling in ear",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13650": {
+   "text": "Other and unspecified symptoms refera...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.135
+  },
+  "13651": {
+   "text": "Itching of ears",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13652": {
+   "text": "Growths or mass of ears",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13653": {
+   "text": "Pulling at ears, picking at ears",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "13654": {
+   "text": "Abnormal size or shape of ears, ears...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14000": {
+   "text": "Nasal congestion",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14050": {
+   "text": "Other symptoms of nose",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.133
+  },
+  "14051": {
+   "text": "Nosebleed (epistaxis)",
+   "k": 7,
+   "how": "keyword",
+   "c": 0
+  },
+  "14052": {
+   "text": "Sore in nose",
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "14053": {
+   "text": "Inflammation and swelling of nose",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.143
+  },
+  "14054": {
+   "text": "Problem with appearance of nose",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14100": {
+   "text": "Sinus problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14101": {
+   "text": "Sinus pain and pressure",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.186
+  },
+  "14102": {
+   "text": "Sinus inflammation, infection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14103": {
+   "text": "Sinus congestion",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14150": {
+   "text": "Shortness of breath",
+   "k": 10,
+   "how": "keyword",
+   "c": 0
+  },
+  "14200": {
+   "text": "Labored or difficult breathing (dyspnea)",
+   "k": 8,
+   "how": "keyword",
+   "c": 0.135
+  },
+  "14250": {
+   "text": "Wheezing",
+   "k": 10,
+   "how": "tfidf",
+   "c": 0.288
+  },
+  "14300": {
+   "text": "Breathing problems, NEC",
+   "k": 4,
+   "how": "tfidf_ask",
+   "c": 0.234
+  },
+  "14301": {
+   "text": "Disorders of respiratory sound, NEC",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14302": {
+   "text": "Rapid breathing (hyperventilation)",
+   "k": 4,
+   "how": "tfidf_ask",
+   "c": 0.176
+  },
+  "14350": {
+   "text": "Sneezing",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14400": {
+   "text": "Cough",
+   "k": 13,
+   "how": "tfidf",
+   "c": 0.25
+  },
+  "14450": {
+   "text": "Head cold, upper respiratory infectio...",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.129
+  },
+  "14500": {
+   "text": "General viral infection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14501": {
+   "text": "Flu",
+   "k": 13,
+   "how": "keyword",
+   "c": 0.074
+  },
+  "14550": {
+   "text": "Symptoms referable to throat",
+   "k": 15,
+   "how": "none",
+   "c": 0.116
+  },
+  "14551": {
+   "text": "Throat soreness",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.168
+  },
+  "14552": {
+   "text": "Throat pain",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.137
+  },
+  "14553": {
+   "text": "Throat infection",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.128
+  },
+  "14554": {
+   "text": "Throat irritation, scratch, tickle",
+   "k": 14,
+   "how": "tfidf_ask",
+   "c": 0.182
+  },
+  "14555": {
+   "text": "Throat swelling",
+   "k": 15,
+   "how": "none",
+   "c": 0.133
+  },
+  "14556": {
+   "text": "Throat lump or mass",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.161
+  },
+  "14600": {
+   "text": "Symptoms referable to tonsils",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.132
+  },
+  "14700": {
+   "text": "Abnormalities of sputum or phlegm",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14701": {
+   "text": "Coughing up blood",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.143
+  },
+  "14702": {
+   "text": "Pus in sputum",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14703": {
+   "text": "Excessive sputum",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14750": {
+   "text": "Congestion in chest",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.13
+  },
+  "14800": {
+   "text": "Disorders of voice",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14801": {
+   "text": "Hoarseness, loss of voice",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14802": {
+   "text": "Hypernasality",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "14850": {
+   "text": "Other symptoms referable to the respi...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.136
+  },
+  "14851": {
+   "text": "Lung pain",
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "14852": {
+   "text": "Lung infection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15000": {
+   "text": "Symptoms of teeth and gums",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.141
+  },
+  "15001": {
+   "text": "Toothache",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15002": {
+   "text": "Gum pain",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "15003": {
+   "text": "Bleeding gums",
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.291
+  },
+  "15010": {
+   "text": "Symptoms of the jaw, NOS",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "15011": {
+   "text": "Symptoms of the jaw, swelling",
+   "k": 15,
+   "how": "none",
+   "c": 0.142
+  },
+  "15012": {
+   "text": "Symptoms of the jaw, lump or mass",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "15050": {
+   "text": "Symptoms referable to lips",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.125
+  },
+  "15051": {
+   "text": "Cracked, bleeding, dry lips",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.174
+  },
+  "15052": {
+   "text": "Abnormal color of lips",
+   "k": 15,
+   "how": "none",
+   "c": 0.096
+  },
+  "15053": {
+   "text": "Cold sore",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.244
+  },
+  "15100": {
+   "text": "Symptoms referable to mouth",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.145
+  },
+  "15101": {
+   "text": "Mouth pain, burning, soreness",
+   "k": 3,
+   "how": "keyword",
+   "c": 0.107
+  },
+  "15102": {
+   "text": "Mouth bleeding",
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.291
+  },
+  "15103": {
+   "text": "Mouth dryness",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15104": {
+   "text": "Mouth ulcer, sore",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.128
+  },
+  "15150": {
+   "text": "Symptoms referable to tongue",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.145
+  },
+  "15151": {
+   "text": "Tongue pain",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "15152": {
+   "text": "Tongue bleeding",
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.291
+  },
+  "15153": {
+   "text": "Tongue inflammation, infection, swelling",
+   "k": 15,
+   "how": "none",
+   "c": 0.122
+  },
+  "15154": {
+   "text": "Abnormal color, ridges, coated tongue",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15200": {
+   "text": "Difficulty in swallowing (dysphagia)",
+   "k": 15,
+   "how": "none",
+   "c": 0.132
+  },
+  "15250": {
+   "text": "Nausea",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15300": {
+   "text": "Vomiting",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15350": {
+   "text": "Heartburn and indigestion (dyspepsia)",
+   "k": 0,
+   "how": "keyword",
+   "c": 0
+  },
+  "15400": {
+   "text": "Gastrointestinal infection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15450": {
+   "text": "Stomach and abdominal pain, cramps an...",
+   "k": 15,
+   "how": "none",
+   "c": 0.079
+  },
+  "15451": {
+   "text": "Abdominal pain, cramps, spasms, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0.088
+  },
+  "15452": {
+   "text": "Lower abdominal pain, cramps, spasms,",
+   "k": 15,
+   "how": "none",
+   "c": 0.076
+  },
+  "15453": {
+   "text": "Upper abdominal pain, cramps, spasms",
+   "k": 15,
+   "how": "none",
+   "c": 0.088
+  },
+  "15650": {
+   "text": "Change in abdominal size",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15651": {
+   "text": "Abdominal distention, fullness, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15652": {
+   "text": "Abdominal mass or tumor",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15653": {
+   "text": "Abdominal swelling, NOS",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.171
+  },
+  "15700": {
+   "text": "Appetite, abnormal",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15701": {
+   "text": "Excessive appetite",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15702": {
+   "text": "Decreased appetite",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15750": {
+   "text": "Difficulty eating",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.135
+  },
+  "15800": {
+   "text": "Gastrointestinal bleeding",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.165
+  },
+  "15801": {
+   "text": "Blood in stool (melena)",
+   "k": 15,
+   "how": "none",
+   "c": 0.119
+  },
+  "15802": {
+   "text": "Vomiting blood (hematemesis)",
+   "k": 15,
+   "how": "none",
+   "c": 0.129
+  },
+  "15850": {
+   "text": "Flatulence",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15900": {
+   "text": "Constipation",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "15950": {
+   "text": "Diarrhea",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16000": {
+   "text": "Other symptoms or changes in bowel fu...",
+   "k": 15,
+   "how": "none",
+   "c": 0.116
+  },
+  "16001": {
+   "text": "Discharge in stools",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16002": {
+   "text": "Worms",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16003": {
+   "text": "Changes in size, color, shape, or odo...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16004": {
+   "text": "Incontinence of stool",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16050": {
+   "text": "Symptoms referable to anus-rectum",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.137
+  },
+  "16051": {
+   "text": "Anal-rectal pain",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "16052": {
+   "text": "Anal-rectal bleeding",
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.291
+  },
+  "16053": {
+   "text": "Anal-rectal swelling or mass",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "16054": {
+   "text": "Anal-rectal itching",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16100": {
+   "text": "Symptoms of liver, gallbladder, and b...",
+   "k": 15,
+   "how": "none",
+   "c": 0.121
+  },
+  "16101": {
+   "text": "Pain of liver, gallbladder, and bilia...",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.192
+  },
+  "16102": {
+   "text": "Jaundice",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16150": {
+   "text": "Other and unspecified symptoms refera...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.135
+  },
+  "16400": {
+   "text": "Abnormalities of urine",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16401": {
+   "text": "Blood in urine (hematuria)",
+   "k": 15,
+   "how": "none",
+   "c": 0.092
+  },
+  "16402": {
+   "text": "Pus in urine",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16403": {
+   "text": "Unusual color or odor of urine",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16450": {
+   "text": "Frequency and urgency of urination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16451": {
+   "text": "Excessive urination, night (nocturia)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16500": {
+   "text": "Painful urination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16550": {
+   "text": "Incontinence of urine (enuresis)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16551": {
+   "text": "Involuntary urination, can't hold uri...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16552": {
+   "text": "Bedwetting",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16600": {
+   "text": "Other urinary dysfunctions",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16601": {
+   "text": "Retention of urine",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16602": {
+   "text": "Urinary hesitancy",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16603": {
+   "text": "Large volume of urine",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16604": {
+   "text": "Small volume of urine",
+   "k": 14,
+   "how": "tfidf_ask",
+   "c": 0.201
+  },
+  "16650": {
+   "text": "Symptoms of bladder",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.141
+  },
+  "16651": {
+   "text": "Bladder pain",
+   "k": 15,
+   "how": "none",
+   "c": 0.119
+  },
+  "16652": {
+   "text": "Bladder infection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16653": {
+   "text": "Bladder mass",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16700": {
+   "text": "Symptoms of the kidneys",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "16701": {
+   "text": "Kidney pain",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "16702": {
+   "text": "Kidney infection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16703": {
+   "text": "Symptoms of the kidneys -- mass",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "16750": {
+   "text": "Urinary tract infection, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "16800": {
+   "text": "Other symptoms referable to urinary t...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.134
+  },
+  "17000": {
+   "text": "Symptoms of penis",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "17001": {
+   "text": "Pain, aching, soreness, tenderness, p...",
+   "k": 15,
+   "how": "none",
+   "c": 0.114
+  },
+  "17002": {
+   "text": "Infection, inflammation, swelling of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0.122
+  },
+  "17003": {
+   "text": "Lumps, bumps, growths, warts of penis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17050": {
+   "text": "Penile discharge",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17100": {
+   "text": "Symptoms of prostate",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.141
+  },
+  "17101": {
+   "text": "Swelling of prostate",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.156
+  },
+  "17102": {
+   "text": "Infection of prostate",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17150": {
+   "text": "Symptoms of the scrotum and testes",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.142
+  },
+  "17151": {
+   "text": "Pain, aching, tenderness of the scrot...",
+   "k": 15,
+   "how": "none",
+   "c": 0.086
+  },
+  "17152": {
+   "text": "Swelling, inflammation of the scrotum...",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.143
+  },
+  "17153": {
+   "text": "Growths, warts, lumps, bumps of the s...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17154": {
+   "text": "Itching, jock itch of the scrotum and...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17200": {
+   "text": "Other symptoms of male reproductive s...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.122
+  },
+  "17300": {
+   "text": "Absence of menstruation (amenorrhea)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17350": {
+   "text": "Irregularity of menstrual interval",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17351": {
+   "text": "Frequent menstrual interval",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17352": {
+   "text": "Infrequent menstrual interval",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17353": {
+   "text": "Unpredictable menstrual interval",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17400": {
+   "text": "Irregularity of menstrual flow",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17401": {
+   "text": "Excessively heavy (menorrhagia) menst...",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.143
+  },
+  "17402": {
+   "text": "Scanty flow (oligomenorrhea) menstrua...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17403": {
+   "text": "Abnormal material in menstrual flow, ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17450": {
+   "text": "Menstrual symptoms, other and unspeci...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.126
+  },
+  "17451": {
+   "text": "Premenstrual symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.146
+  },
+  "17452": {
+   "text": "Painful menstruation (dysmenorrhea)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17500": {
+   "text": "Menopausal symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.149
+  },
+  "17501": {
+   "text": "Early or late onset of menopause",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17502": {
+   "text": "Vasomotor symptoms-hot flashes",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.166
+  },
+  "17503": {
+   "text": "Emotional symptoms, change of life pr...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.127
+  },
+  "17550": {
+   "text": "Uterine and vaginal bleeding",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.206
+  },
+  "17551": {
+   "text": "Intermenstrual bleeding (metrorrhagia)",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.213
+  },
+  "17552": {
+   "text": "Postmenopausal bleeding",
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.257
+  },
+  "17553": {
+   "text": "Postcoital bleeding, female",
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.257
+  },
+  "17600": {
+   "text": "Vaginal discharge",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17650": {
+   "text": "Other vaginal symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.15
+  },
+  "17651": {
+   "text": "Vaginal pain",
+   "k": 15,
+   "how": "none",
+   "c": 0.117
+  },
+  "17652": {
+   "text": "Vaginal infection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17653": {
+   "text": "Vaginal itching, burning",
+   "k": 3,
+   "how": "keyword",
+   "c": 0
+  },
+  "17654": {
+   "text": "Vaginal dryness",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17700": {
+   "text": "Vulvar disorders",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17701": {
+   "text": "Vulvar itching and irritation, swelling",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.126
+  },
+  "17702": {
+   "text": "Vulvar mass, lump",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17703": {
+   "text": "Vulvar growth, wart, cyst, ulcer, sore",
+   "k": 15,
+   "how": "none",
+   "c": 0.102
+  },
+  "17750": {
+   "text": "Pelvic symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "17751": {
+   "text": "Pelvic pain",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "17752": {
+   "text": "Pelvic pressure or dropping sensation",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.135
+  },
+  "17753": {
+   "text": "Pelvic infection, inflammation",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17900": {
+   "text": "Problems of pregnancy",
+   "k": 8,
+   "how": "tfidf",
+   "c": 0.327
+  },
+  "17901": {
+   "text": "Pain during pregnancy",
+   "k": 8,
+   "how": "tfidf",
+   "c": 0.332
+  },
+  "17902": {
+   "text": "Spotting, bleeding during pregnancy",
+   "k": 8,
+   "how": "tfidf",
+   "c": 0.346
+  },
+  "17903": {
+   "text": "Symptoms of onset of labor",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.133
+  },
+  "17910": {
+   "text": "Postpartum problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "17950": {
+   "text": "Other symptoms referable to the femal...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.125
+  },
+  "18000": {
+   "text": "Pain or soreness of breast",
+   "k": 15,
+   "how": "none",
+   "c": 0.105
+  },
+  "18050": {
+   "text": "Lump or mass of breast",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18100": {
+   "text": "Other symptoms referable to breast",
+   "k": 15,
+   "how": "none",
+   "c": 0.117
+  },
+  "18101": {
+   "text": "Bleeding or discharge from nipple of ...",
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.253
+  },
+  "18102": {
+   "text": "Postpartum problems of breast",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18103": {
+   "text": "Problems with shape or size of breast",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18150": {
+   "text": "Symptoms of infertility",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "18200": {
+   "text": "Hormone deficiency or problem",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18250": {
+   "text": "Symptoms of sexual dysfunction",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.135
+  },
+  "18300": {
+   "text": "Acne or pimples",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18350": {
+   "text": "Discoloration or abnormal pigmentation",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18400": {
+   "text": "Infections of skin, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18401": {
+   "text": "Infection of skin of head or neck area",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18402": {
+   "text": "Infection of skin of arm, hand, or fi...",
+   "k": 15,
+   "how": "none",
+   "c": 0.077
+  },
+  "18403": {
+   "text": "Infection of skin of leg, foot, or toe",
+   "k": 15,
+   "how": "none",
+   "c": 0.098
+  },
+  "18450": {
+   "text": "Symptoms of skin moles",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.149
+  },
+  "18451": {
+   "text": "Change in size or color of skin moles",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18452": {
+   "text": "Bleeding mole",
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.291
+  },
+  "18500": {
+   "text": "Warts, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18550": {
+   "text": "Other growths of skin",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18600": {
+   "text": "Skin rash",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18601": {
+   "text": "Diaper rash",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18650": {
+   "text": "Skin lesion",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18700": {
+   "text": "Skin irritations, NEC",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18701": {
+   "text": "Skin pain",
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "18702": {
+   "text": "Skin itching",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18750": {
+   "text": "Swelling of skin",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.168
+  },
+  "18800": {
+   "text": "Other symptoms referable to skin",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.125
+  },
+  "18801": {
+   "text": "Oiliness of skin",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18802": {
+   "text": "Dryness, peeling, scaliness, roughnes...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18803": {
+   "text": "Wrinkles of skin",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18850": {
+   "text": "Symptoms referable to nails",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.145
+  },
+  "18851": {
+   "text": "Infected nails",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18852": {
+   "text": "Ingrown nails",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18853": {
+   "text": "Brittle, breaking, splitting, cracked...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18900": {
+   "text": "Symptoms referable to hair and scalp",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.14
+  },
+  "18901": {
+   "text": "Too little hair",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18902": {
+   "text": "Unwanted hair",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18903": {
+   "text": "Dryness, flaky scalp",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18904": {
+   "text": "Itching of scalp",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "18950": {
+   "text": "Navel problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19000": {
+   "text": "Neck symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "19001": {
+   "text": "Neck pain, ache, soreness, discomfort",
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "19002": {
+   "text": "Neck cramps, contractures, spasms",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19003": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19004": {
+   "text": "Weakness of neck",
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.256
+  },
+  "19005": {
+   "text": "Swelling of neck",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "19006": {
+   "text": "Lump, mass, tumor of neck",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19050": {
+   "text": "Back symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.186
+  },
+  "19051": {
+   "text": "Back pain, ache, soreness, discomfort",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.136
+  },
+  "19052": {
+   "text": "Back cramps, contractures, spasms",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19053": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19054": {
+   "text": "Weakness of back",
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.255
+  },
+  "19055": {
+   "text": "Swelling of back",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.171
+  },
+  "19056": {
+   "text": "Lump, mass, tumor of back",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19100": {
+   "text": "Low back symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.175
+  },
+  "19101": {
+   "text": "Low back pain, ache, soreness, discom...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.136
+  },
+  "19102": {
+   "text": "Low back cramps, contractures, spasms",
+   "k": 9,
+   "how": "tfidf_ask",
+   "c": 0.175
+  },
+  "19103": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19104": {
+   "text": "Weakness of lower back",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.223
+  },
+  "19105": {
+   "text": "Swelling of lower back",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.148
+  },
+  "19106": {
+   "text": "Lump, mass, tumor of lower back",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19150": {
+   "text": "Hip symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "19151": {
+   "text": "Hip pain, ache, soreness, discomfort",
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "19152": {
+   "text": "Hip cramps, contractures, spasms",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19153": {
+   "text": "Limitation of movement, stiffness of hip",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19154": {
+   "text": "Weakness of hip",
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.256
+  },
+  "19155": {
+   "text": "Swelling of hip",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "19156": {
+   "text": "Lump, mass, tumor of hip",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19200": {
+   "text": "Leg symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.149
+  },
+  "19201": {
+   "text": "Leg pain, ache, soreness, discomfort",
+   "k": 15,
+   "how": "none",
+   "c": 0.106
+  },
+  "19202": {
+   "text": "Leg cramps, contractures, spasms",
+   "k": 9,
+   "how": "tfidf_ask",
+   "c": 0.218
+  },
+  "19203": {
+   "text": "Limitation of movement, stiffness of leg",
+   "k": 15,
+   "how": "none",
+   "c": 0.069
+  },
+  "19204": {
+   "text": "Weakness of leg",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.237
+  },
+  "19205": {
+   "text": "Swelling of leg",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.168
+  },
+  "19206": {
+   "text": "Lump, mass, tumor of leg",
+   "k": 9,
+   "how": "tfidf_ask",
+   "c": 0.13
+  },
+  "19250": {
+   "text": "Knee symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.137
+  },
+  "19251": {
+   "text": "Knee pain, ache, soreness, discomfort",
+   "k": 15,
+   "how": "none",
+   "c": 0.1
+  },
+  "19252": {
+   "text": "Knee cramps, contractures, spasms",
+   "k": 9,
+   "how": "tfidf_ask",
+   "c": 0.17
+  },
+  "19253": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19254": {
+   "text": "Weakness of knee",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.224
+  },
+  "19255": {
+   "text": "Swelling of knee",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.151
+  },
+  "19256": {
+   "text": "Lump, mass, tumor of knee",
+   "k": 14,
+   "how": "tfidf_ask",
+   "c": 0.12
+  },
+  "19300": {
+   "text": "Ankle symptoms",
+   "k": 15,
+   "how": "none",
+   "c": 0.145
+  },
+  "19301": {
+   "text": "Ankle pain, ache, soreness, discomfort",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.157
+  },
+  "19302": {
+   "text": "Ankle cramps, contractures, spasms",
+   "k": 9,
+   "how": "tfidf_ask",
+   "c": 0.164
+  },
+  "19303": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19304": {
+   "text": "Weakness of ankle",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.202
+  },
+  "19305": {
+   "text": "Swelling of ankle",
+   "k": 12,
+   "how": "tfidf",
+   "c": 0.3
+  },
+  "19306": {
+   "text": "Lump, mass, tumor of ankle",
+   "k": 12,
+   "how": "tfidf",
+   "c": 0.25
+  },
+  "19350": {
+   "text": "Foot and toe symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.153
+  },
+  "19351": {
+   "text": "Foot and toe pain, ache, soreness, di...",
+   "k": 15,
+   "how": "none",
+   "c": 0.114
+  },
+  "19352": {
+   "text": "Foot and toe cramps, contractures, sp...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19353": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19354": {
+   "text": "Weakness of foot and toe",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.244
+  },
+  "19355": {
+   "text": "Swelling of foot and toe",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.173
+  },
+  "19356": {
+   "text": "Lump, mass, tumor of foot and toe",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19400": {
+   "text": "Shoulder symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.149
+  },
+  "19401": {
+   "text": "Shoulder pain, ache, soreness, discom...",
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "19402": {
+   "text": "Shoulder cramps, contractures, spasms",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19403": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19404": {
+   "text": "Weakness of shoulder",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.237
+  },
+  "19405": {
+   "text": "Swelling of shoulder",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.168
+  },
+  "19406": {
+   "text": "Lump, mass, tumor of shoulder",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19450": {
+   "text": "Arm symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.166
+  },
+  "19451": {
+   "text": "Arm pain, ache, soreness, discomfort",
+   "k": 15,
+   "how": "none",
+   "c": 0.119
+  },
+  "19452": {
+   "text": "Arm cramps, contractures, spasms",
+   "k": 9,
+   "how": "tfidf_ask",
+   "c": 0.206
+  },
+  "19453": {
+   "text": "Limitation of movement, stiffness of arm",
+   "k": 15,
+   "how": "none",
+   "c": 0.082
+  },
+  "19454": {
+   "text": "Weakness of arm",
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.263
+  },
+  "19455": {
+   "text": "Swelling of arm",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.173
+  },
+  "19456": {
+   "text": "Lump, mass, tumor of arm",
+   "k": 15,
+   "how": "none",
+   "c": 0.1
+  },
+  "19500": {
+   "text": "Elbow symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.16
+  },
+  "19501": {
+   "text": "Elbow pain, ache, soreness, discomfort",
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "19502": {
+   "text": "Elbow cramps, contractures, spasms",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19503": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19504": {
+   "text": "Weakness of elbow",
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.256
+  },
+  "19505": {
+   "text": "Swelling of elbow",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "19506": {
+   "text": "Lump, mass, tumor of elbow",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19550": {
+   "text": "Wrist symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.152
+  },
+  "19551": {
+   "text": "Wrist pain, ache, soreness, discomfort",
+   "k": 15,
+   "how": "none",
+   "c": 0.108
+  },
+  "19552": {
+   "text": "Wrist cramps, contractures, spasms",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19553": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19554": {
+   "text": "Weakness of wrist",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.241
+  },
+  "19555": {
+   "text": "Swelling of wrist",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.212
+  },
+  "19556": {
+   "text": "Lump, mass, tumor of wrist",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19600": {
+   "text": "Hand and finger symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.128
+  },
+  "19601": {
+   "text": "Hand and finger pain, ache, soreness,...",
+   "k": 15,
+   "how": "none",
+   "c": 0.103
+  },
+  "19602": {
+   "text": "Hand and finger cramps, contractures,...",
+   "k": 9,
+   "how": "tfidf_ask",
+   "c": 0.161
+  },
+  "19603": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19604": {
+   "text": "Weakness of hand and finger",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.195
+  },
+  "19605": {
+   "text": "Swelling of hand and finger",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.135
+  },
+  "19606": {
+   "text": "Lump, mass, tumor of hand and finger",
+   "k": 14,
+   "how": "tfidf_ask",
+   "c": 0.145
+  },
+  "19650": {
+   "text": "Symptoms of unspecified muscles",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.143
+  },
+  "19651": {
+   "text": "Unspecified muscle pain, ache, sorene...",
+   "k": 15,
+   "how": "none",
+   "c": 0.112
+  },
+  "19652": {
+   "text": "Unspecified muscle cramps, contractur...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19653": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19654": {
+   "text": "Weakness of unspecified muscles",
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.259
+  },
+  "19655": {
+   "text": "Swelling of unspecified muscles",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.159
+  },
+  "19656": {
+   "text": "Lump, mass, tumor of unspecified muscles",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19700": {
+   "text": "Symptoms of unspecified joints",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.152
+  },
+  "19701": {
+   "text": "Unspecified joint pain, ache, sorenes...",
+   "k": 15,
+   "how": "none",
+   "c": 0.113
+  },
+  "19702": {
+   "text": "Unspecified joint cramps, contracture...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19703": {
+   "text": "Limitation of movement, stiffness of ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19704": {
+   "text": "Weakness of unspecified joints",
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.277
+  },
+  "19705": {
+   "text": "Swelling of unspecified joints",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.171
+  },
+  "19706": {
+   "text": "Lump, mass, tumor of unspecified joints",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19750": {
+   "text": "Musculoskeletal deformities",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19751": {
+   "text": "Bowlegged, knock-kneed",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19752": {
+   "text": "Posture problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19753": {
+   "text": "Pigeon-toed, feet turn in",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "19800": {
+   "text": "Other musculoskeletal symptoms",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.122
+  },
+  "20050": {
+   "text": "Intestinal infectious diseases",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20100": {
+   "text": "Streptococcal infection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20150": {
+   "text": "Viral diseases",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20151": {
+   "text": "HIV with or without associated conditions",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20160": {
+   "text": "Coronavirus infection, unspecified",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20170": {
+   "text": "SARS-assoc coronavirus cause of dis class...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20171": {
+   "text": "Other coronavirus cause of dis class...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20200": {
+   "text": "Venereal diseases",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20250": {
+   "text": "Fungus infections (mycoses)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20300": {
+   "text": "Parasitic diseases",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20310": {
+   "text": "Sepsis, septicemia",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "20350": {
+   "text": "Other and unspecified infectious and ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21000": {
+   "text": "Cancer, gastrointestinal tract",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21050": {
+   "text": "Cancer, respiratory tract",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21100": {
+   "text": "Cancer, skin and subcutaneous tissues",
+   "k": 14,
+   "how": "keyword",
+   "c": 0
+  },
+  "21150": {
+   "text": "Cancer, breast",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21200": {
+   "text": "Cancer, female genital tract",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21250": {
+   "text": "Cancer, male genital tract",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21260": {
+   "text": "Cancer of urinary tract",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21300": {
+   "text": "Other malignant neoplasms",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21350": {
+   "text": "Hodgkin's disease, lymphomata, leukemias",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21400": {
+   "text": "Fibroids and other uterine neoplasms",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21450": {
+   "text": "Other benign neoplasms",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "21500": {
+   "text": "Neoplasm of uncertain nature",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "22000": {
+   "text": "Diseases of the thyroid gland",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "22010": {
+   "text": "Diabetic skin ulcer (wound check)",
+   "k": 11,
+   "how": "tfidf_ask",
+   "c": 0.239
+  },
+  "22050": {
+   "text": "Diabetes mellitus",
+   "k": 11,
+   "how": "tfidf_ask",
+   "c": 0.248
+  },
+  "22100": {
+   "text": "Gout, hyperuricemia",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "22150": {
+   "text": "Other endocrine, nutritional, and met...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "22500": {
+   "text": "Anemia",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "22550": {
+   "text": "Other diseases of blood and blood-for...",
+   "k": 15,
+   "how": "none",
+   "c": 0.106
+  },
+  "23000": {
+   "text": "Organic psychoses",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23050": {
+   "text": "Functional psychoses",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23100": {
+   "text": "Neuroses",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23150": {
+   "text": "Personality and character disorders",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23200": {
+   "text": "Alcoholism",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23210": {
+   "text": "Drug dependence",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23250": {
+   "text": "Mental retardation",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23300": {
+   "text": "Other and unspecified mental disorders",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23301": {
+   "text": "Attention deficit disorder (ADD)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23500": {
+   "text": "Multiple sclerosis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23550": {
+   "text": "Parkinson's disease (paralysis agitans)",
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.188
+  },
+  "23600": {
+   "text": "Epilepsy",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23650": {
+   "text": "Migraine headache",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "23700": {
+   "text": "Other and unspecified diseases of the...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "24000": {
+   "text": "Inflammatory diseases of the eye",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "24050": {
+   "text": "Refractive error",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "24100": {
+   "text": "Cataract",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "24150": {
+   "text": "Glaucoma",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "24200": {
+   "text": "Other diseases of the eye",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "24500": {
+   "text": "Otitis media",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "24550": {
+   "text": "Other diseases of the ear",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "25000": {
+   "text": "Rheumatic fever and chronic rheumatic...",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.155
+  },
+  "25050": {
+   "text": "Hypertension with involvement of targ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "25100": {
+   "text": "Hypertension",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "25150": {
+   "text": "Ischemic heart disease",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.224
+  },
+  "25200": {
+   "text": "Other heart disease",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.174
+  },
+  "25250": {
+   "text": "Cerebrovascular disease",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "25300": {
+   "text": "Atherosclerosis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "25350": {
+   "text": "Phlebitis, thrombophlebitis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "25400": {
+   "text": "Varicose veins",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "25450": {
+   "text": "Hemorrhoids",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "25500": {
+   "text": "Other disease of circulatory system",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26000": {
+   "text": "Upper respiratory infections except t...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26050": {
+   "text": "Tonsillitis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26100": {
+   "text": "Bronchitis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26200": {
+   "text": "Emphysema",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26250": {
+   "text": "Asthma",
+   "k": 10,
+   "how": "tfidf",
+   "c": 0.371
+  },
+  "26300": {
+   "text": "Pneumonia",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26301": {
+   "text": "Pneumonia due to SARS-associated coronavirus",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26310": {
+   "text": "COVID-19",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26320": {
+   "text": "COVID-19, virus not identified",
+   "k": 2,
+   "how": "tfidf_ask",
+   "c": 0.125
+  },
+  "26330": {
+   "text": "Vaping-related disorder",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26350": {
+   "text": "Hay fever",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.25
+  },
+  "26360": {
+   "text": "Personal history of COVID-19",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26370": {
+   "text": "Post COVID-10 condition, unspecified",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26400": {
+   "text": "Other respiratory diseases",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26500": {
+   "text": "Diseases of the esophagus, stomach, a...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26550": {
+   "text": "Appendicitis, all types",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26600": {
+   "text": "Hernia of abdominal cavity",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26650": {
+   "text": "Diseases of the intestine and peritoneum",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26700": {
+   "text": "Diseases of the liver, gallbladder, a...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26750": {
+   "text": "Other diseases of digestive system",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26751": {
+   "text": "Dental abscess",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26752": {
+   "text": "Dental cavities",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26753": {
+   "text": "Canker sore",
+   "k": 15,
+   "how": "none",
+   "c": 0.094
+  },
+  "26754": {
+   "text": "Stomatitis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "26755": {
+   "text": "Temperomandibular joint (TMJ) pain",
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "27000": {
+   "text": "Cystitis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "27050": {
+   "text": "Urinary tract disease except cystitis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "27100": {
+   "text": "Diseases of the male genital organs",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "27150": {
+   "text": "Fibrocystic and other diseases of breast",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "27200": {
+   "text": "Pelvic inflammatory disease (PID)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "27250": {
+   "text": "Cervicitis, vaginitis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "27300": {
+   "text": "Other diseases of female reproductive...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "27350": {
+   "text": "Diagnosed complications of pregnancy ...",
+   "k": 8,
+   "how": "tfidf",
+   "c": 0.307
+  },
+  "27360": {
+   "text": "Other diseases genitourinary system, NEC",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "28000": {
+   "text": "Carbuncle, furuncle, boil, cellulitis...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "28050": {
+   "text": "Impetigo",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "28100": {
+   "text": "Seborrheic dermatitis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "28150": {
+   "text": "Eczema and dermatitis, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "28200": {
+   "text": "Psoriasis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "28250": {
+   "text": "Other diseases of the skin",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "29000": {
+   "text": "Arthritis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "29050": {
+   "text": "Nonarticular rheumatism",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "29100": {
+   "text": "Other musculoskeletal or connective t...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "29500": {
+   "text": "Congenital anomalies of heart and cir...",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.165
+  },
+  "29550": {
+   "text": "Undescended testicles",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "29600": {
+   "text": "Other and unspecified congenital anom...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "29800": {
+   "text": "Prematurity",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "29900": {
+   "text": "All other perinatal conditions",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "31000": {
+   "text": "General medical examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "31030": {
+   "text": "Encounter for screening for COVID-19",
+   "k": 15,
+   "how": "none",
+   "c": 0.094
+  },
+  "31050": {
+   "text": "Well baby examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "31300": {
+   "text": "General psychiatric or psychological ...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "32000": {
+   "text": "Pregnancy, unconfirmed",
+   "k": 8,
+   "how": "tfidf",
+   "c": 0.286
+  },
+  "32050": {
+   "text": "Prenatal examination, routine",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "32150": {
+   "text": "Postpartum examination, routine",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "32200": {
+   "text": "Breast examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "32250": {
+   "text": "Gynecological examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "32300": {
+   "text": "Eye examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "32350": {
+   "text": "Heart examination",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.22
+  },
+  "32400": {
+   "text": "Other special examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33000": {
+   "text": "Sensitization test",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33050": {
+   "text": "Skin immunity test",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33100": {
+   "text": "Glucose level determination",
+   "k": 11,
+   "how": "tfidf_ask",
+   "c": 0.151
+  },
+  "33110": {
+   "text": "SARS-CoV-2 (Coronavirus disease [COVID-19]) test",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33111": {
+   "text": "SARS-CoV-2 (Coronavirus disease [COVID-19]) antibody test",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33140": {
+   "text": "Human immunodeficiency virus (HIV) test",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33150": {
+   "text": "Other blood test",
+   "k": 15,
+   "how": "none",
+   "c": 0.102
+  },
+  "33151": {
+   "text": "Blood test for venereal disease",
+   "k": 15,
+   "how": "none",
+   "c": 0.098
+  },
+  "33200": {
+   "text": "Blood pressure test",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.145
+  },
+  "33250": {
+   "text": "Urine test",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33300": {
+   "text": "Diagnostic endoscopies",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33350": {
+   "text": "Biopsies",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33400": {
+   "text": "Mammography, xerography, breast therm...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33450": {
+   "text": "Diagnostic radiology",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33500": {
+   "text": "EKG, ECG, electrocardiogram, treadmil...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33550": {
+   "text": "EEG, electroencephalogram",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33600": {
+   "text": "Hearing test",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33650": {
+   "text": "Pap smear",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33700": {
+   "text": "Other and unspecified diagnostic tests",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33701": {
+   "text": "Glaucoma test",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "33702": {
+   "text": "Throat culture",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.123
+  },
+  "33703": {
+   "text": "Heart catheterization",
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.18
+  },
+  "33704": {
+   "text": "Other cultures",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "34000": {
+   "text": "Prophylactic inoculations",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "34001": {
+   "text": "COVID-19 immunization",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "34050": {
+   "text": "Exposure to venereal disease",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "34080": {
+   "text": "Possible HIV",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "34090": {
+   "text": "Exposure to human immunodeficiency vi...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "34100": {
+   "text": "Exposure to other infectious diseases",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "34150": {
+   "text": "Exposure to bodily fluids of another ...",
+   "k": 13,
+   "how": "keyword",
+   "c": 0
+  },
+  "35000": {
+   "text": "Family planning, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "35050": {
+   "text": "Contraceptive medication",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "35100": {
+   "text": "Contraceptive device",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "35150": {
+   "text": "Counseling and examinations for pregn...",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.231
+  },
+  "35200": {
+   "text": "Abortion to be performed (at this visit)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "35250": {
+   "text": "Sterilization to be performed (at thi...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "35300": {
+   "text": "Artificial insemination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "35350": {
+   "text": "Preconception Counseling and Education",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "41000": {
+   "text": "Allergy medication",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "41100": {
+   "text": "Injections",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "41110": {
+   "text": "Noncompliance with medication therapy",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "41150": {
+   "text": "Medication, other and unspecified kinds",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "42000": {
+   "text": "Preoperative visit for specified/unsp...",
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.134
+  },
+  "42050": {
+   "text": "Postoperative visit",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "44000": {
+   "text": "Physical medicine and rehabilitation",
+   "k": 5,
+   "how": "tfidf_ask",
+   "c": 0.156
+  },
+  "44010": {
+   "text": "Cardiopulmonary resuscitation",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "44050": {
+   "text": "Respiratory therapy",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "44100": {
+   "text": "Psychotherapy",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "44101": {
+   "text": "Group counseling",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "44150": {
+   "text": "Radiation therapy",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "44200": {
+   "text": "Acupuncture",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "44250": {
+   "text": "Chemotherapy",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45000": {
+   "text": "Tube insertion",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45050": {
+   "text": "Cauterization, all sites",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45070": {
+   "text": "IV therapy, infusion",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45100": {
+   "text": "Urinary tract instrumentation and cat...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45150": {
+   "text": "Fitting glasses and contact lenses",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45180": {
+   "text": "Detoxification",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45181": {
+   "text": "Alcohol detoxification",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45182": {
+   "text": "Drug detoxification",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45200": {
+   "text": "Minor surgery",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45201": {
+   "text": "Wart removed",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45210": {
+   "text": "Major surgery",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45250": {
+   "text": "Kidney dialysis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45290": {
+   "text": "Internal prosthetic device",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45300": {
+   "text": "External prosthetic devices, artifici...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45350": {
+   "text": "Corrective appliances",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45400": {
+   "text": "Cast, splint - application, removal",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45450": {
+   "text": "Dressing, bandage - application, change",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45500": {
+   "text": "Irrigation, lavage",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45550": {
+   "text": "Suture - insertion, removal",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45560": {
+   "text": "Cosmetic injection, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45561": {
+   "text": "Botox injection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45600": {
+   "text": "Other specific therapeutic procedures...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45650": {
+   "text": "Transplant, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45651": {
+   "text": "Transplant, failure",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "45652": {
+   "text": "Transplant, rejection",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "46000": {
+   "text": "Diet and nutritional counseling",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "46040": {
+   "text": "Human immunodeficiency virus (HIV) co...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "46050": {
+   "text": "Medical counseling, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "46051": {
+   "text": "Family history of cardiovascular disease",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "46052": {
+   "text": "Family history of cancer",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "46053": {
+   "text": "Family history of diabetes",
+   "k": 11,
+   "how": "tfidf_ask",
+   "c": 0.217
+  },
+  "46054": {
+   "text": "Family history of other disease or co...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "47000": {
+   "text": "Economic problem",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "47020": {
+   "text": "Problem with access to medical care",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "47050": {
+   "text": "Marital problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "47100": {
+   "text": "Parent-child problems",
+   "k": 15,
+   "how": "none",
+   "c": 0.08
+  },
+  "47150": {
+   "text": "Other problems of family relationship",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "47200": {
+   "text": "Educational problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "47250": {
+   "text": "Occupational problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "47300": {
+   "text": "Social adjustment problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "47350": {
+   "text": "Legal problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "47351": {
+   "text": "Police involvement in outpatient visi...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "47400": {
+   "text": "Other social problems",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "48000": {
+   "text": "Progress visit, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "50050": {
+   "text": "Fracture/dislocation of head and face",
+   "k": 9,
+   "how": "tfidf",
+   "c": 0.272
+  },
+  "50100": {
+   "text": "Fracture/dislocation of spinal column",
+   "k": 9,
+   "how": "tfidf",
+   "c": 0.277
+  },
+  "50150": {
+   "text": "Fracture/dislocation of trunk area, e...",
+   "k": 9,
+   "how": "tfidf",
+   "c": 0.288
+  },
+  "50200": {
+   "text": "Fracture/dislocation of leg",
+   "k": 9,
+   "how": "tfidf",
+   "c": 0.353
+  },
+  "50250": {
+   "text": "Fracture/dislocation of ankle",
+   "k": 9,
+   "how": "tfidf",
+   "c": 0.275
+  },
+  "50300": {
+   "text": "Fracture/dislocation of foot and toes",
+   "k": 9,
+   "how": "tfidf",
+   "c": 0.35
+  },
+  "50350": {
+   "text": "Fracture/dislocation of arm",
+   "k": 9,
+   "how": "tfidf",
+   "c": 0.344
+  },
+  "50400": {
+   "text": "Fracture/dislocation of wrist",
+   "k": 9,
+   "how": "tfidf",
+   "c": 0.315
+  },
+  "50450": {
+   "text": "Fracture/dislocation of hand and fingers",
+   "k": 9,
+   "how": "tfidf",
+   "c": 0.272
+  },
+  "50500": {
+   "text": "Fracture, other and unspecified",
+   "k": 9,
+   "how": "tfidf",
+   "c": 0.321
+  },
+  "51050": {
+   "text": "Sprain and strain of cervical spine, ...",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.13
+  },
+  "51100": {
+   "text": "Sprain and strain of back",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.142
+  },
+  "51150": {
+   "text": "Sprain and strain of knee",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.131
+  },
+  "51200": {
+   "text": "Sprain and strain of ankle",
+   "k": 12,
+   "how": "tfidf",
+   "c": 0.257
+  },
+  "51250": {
+   "text": "Sprain and strain of wrist",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.174
+  },
+  "51300": {
+   "text": "Sprain or strain, other and unspecified",
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.13
+  },
+  "52050": {
+   "text": "Laceration/cut of head and neck area",
+   "k": 14,
+   "how": "keyword",
+   "c": 0.099
+  },
+  "52100": {
+   "text": "Laceration/cut of facial area",
+   "k": 14,
+   "how": "keyword",
+   "c": 0.098
+  },
+  "52150": {
+   "text": "Laceration/cut of trunk area",
+   "k": 14,
+   "how": "keyword",
+   "c": 0.099
+  },
+  "52200": {
+   "text": "Laceration/cut of lower extremity",
+   "k": 14,
+   "how": "keyword",
+   "c": 0.083
+  },
+  "52250": {
+   "text": "Laceration/cut of upper extremity",
+   "k": 14,
+   "how": "keyword",
+   "c": 0.099
+  },
+  "52300": {
+   "text": "Laceration/cut, site unspecified",
+   "k": 14,
+   "how": "keyword",
+   "c": 0.092
+  },
+  "53050": {
+   "text": "Puncture wound of head, neck and faci...",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.208
+  },
+  "53100": {
+   "text": "Puncture wound of trunk area",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.167
+  },
+  "53150": {
+   "text": "Puncture wound of lower extremity",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.172
+  },
+  "53200": {
+   "text": "Puncture wound of upper extremity",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.198
+  },
+  "53250": {
+   "text": "Puncture wound, site unspecified",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.187
+  },
+  "54050": {
+   "text": "Contusions/abrasions/bruises of head,...",
+   "k": 14,
+   "how": "keyword",
+   "c": 0
+  },
+  "54100": {
+   "text": "Contusions/abrasions/bruises of eye",
+   "k": 14,
+   "how": "keyword",
+   "c": 0
+  },
+  "54150": {
+   "text": "Contusions/abrasions/bruises of trunk...",
+   "k": 14,
+   "how": "keyword",
+   "c": 0
+  },
+  "54200": {
+   "text": "Contusions/abrasions/bruises of lower...",
+   "k": 14,
+   "how": "keyword",
+   "c": 0
+  },
+  "54250": {
+   "text": "Contusions/abrasions/bruises of upper...",
+   "k": 14,
+   "how": "keyword",
+   "c": 0
+  },
+  "54300": {
+   "text": "Contusion/abrasion/bruise, site unspe...",
+   "k": 14,
+   "how": "keyword",
+   "c": 0.101
+  },
+  "55050": {
+   "text": "Injury, other and unspecified of head...",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.154
+  },
+  "55100": {
+   "text": "Injury, other and unspecified, of eye",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.161
+  },
+  "55150": {
+   "text": "Injury, other and unspecified, of back",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.154
+  },
+  "55200": {
+   "text": "Injury, other and unspecified, of che...",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.161
+  },
+  "55250": {
+   "text": "Injury, other and unspecified, of hip",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.161
+  },
+  "55300": {
+   "text": "Injury, other and unspecified, of leg",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.152
+  },
+  "55350": {
+   "text": "Injury, other and unspecified, of knee",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.14
+  },
+  "55400": {
+   "text": "Injury, other and unspecified, of ankle",
+   "k": 15,
+   "how": "none",
+   "c": 0.14
+  },
+  "55450": {
+   "text": "Injury, other and unspecified, of foo...",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.161
+  },
+  "55500": {
+   "text": "Injury, other and unspecified, of sho...",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.161
+  },
+  "55550": {
+   "text": "Injury, other and unspecified, of arm",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.155
+  },
+  "55600": {
+   "text": "Injury, other and unspecified, of elbow",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.161
+  },
+  "55650": {
+   "text": "Injury, other and unspecified, of wrist",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.177
+  },
+  "55700": {
+   "text": "Injury, other and unspecified, of han...",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.161
+  },
+  "55750": {
+   "text": "Injury, multiple or unspecified",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.173
+  },
+  "56000": {
+   "text": "Foreign body in eye",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.179
+  },
+  "56050": {
+   "text": "Foreign body in nose",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.153
+  },
+  "56100": {
+   "text": "Foreign body in skin",
+   "k": 15,
+   "how": "none",
+   "c": 0.153
+  },
+  "56150": {
+   "text": "Foreign body in digestive tract",
+   "k": 15,
+   "how": "none",
+   "c": 0.106
+  },
+  "56160": {
+   "text": "Foreign body in respiratory tract",
+   "k": 15,
+   "how": "none",
+   "c": 0.105
+  },
+  "56200": {
+   "text": "Foreign body in other and unspecified...",
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.127
+  },
+  "57050": {
+   "text": "Burn, all degrees, to head, neck, and...",
+   "k": 3,
+   "how": "tfidf",
+   "c": 0.277
+  },
+  "57100": {
+   "text": "Burn, all degrees, to trunk area",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.226
+  },
+  "57150": {
+   "text": "Burn, all degrees, to extremities",
+   "k": 3,
+   "how": "tfidf",
+   "c": 0.268
+  },
+  "57200": {
+   "text": "Burn, all degrees, to site unspecified",
+   "k": 3,
+   "how": "tfidf",
+   "c": 0.277
+  },
+  "57500": {
+   "text": "Sunburn, windburn",
+   "k": 3,
+   "how": "keyword",
+   "c": 0
+  },
+  "57550": {
+   "text": "Insect bite",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "57600": {
+   "text": "Animal, human bite",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58000": {
+   "text": "Late effects of an old injury",
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.19
+  },
+  "58050": {
+   "text": "Motor vehicle accident, type of injur...",
+   "k": 2,
+   "how": "tfidf",
+   "c": 0.25
+  },
+  "58100": {
+   "text": "Accident, NOS",
+   "k": 2,
+   "how": "tfidf_ask",
+   "c": 0.249
+  },
+  "58150": {
+   "text": "Violence, NOS",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58151": {
+   "text": "Child abuse or neglect",
+   "k": 15,
+   "how": "none",
+   "c": 0.11
+  },
+  "58152": {
+   "text": "Battered spouse",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58153": {
+   "text": "Elder abuse",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58154": {
+   "text": "Gunshot wound",
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.208
+  },
+  "58180": {
+   "text": "Intentional self-mutilation",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58200": {
+   "text": "Suicide attempt",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58201": {
+   "text": "Overdose, intentional",
+   "k": 5,
+   "how": "tfidf_ask",
+   "c": 0.145
+  },
+  "58300": {
+   "text": "Rape",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58301": {
+   "text": "Sexual abuse",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58350": {
+   "text": "Dead on arrival (DOA)",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58360": {
+   "text": "Respiratory arrest",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58370": {
+   "text": "Cardiac arrest",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58380": {
+   "text": "Drowning",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58390": {
+   "text": "Cardiopulmonary arrest",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58400": {
+   "text": "Unconscious on arrival",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "58410": {
+   "text": "State of consciousness not specified",
+   "k": 15,
+   "how": "none",
+   "c": 0.1
+  },
+  "58420": {
+   "text": "Altered level of consciousness",
+   "k": 15,
+   "how": "none",
+   "c": 0.081
+  },
+  "59000": {
+   "text": "Accidental poisoning",
+   "k": 5,
+   "how": "tfidf_ask",
+   "c": 0.236
+  },
+  "59001": {
+   "text": "Food poisoning",
+   "k": 5,
+   "how": "tfidf_ask",
+   "c": 0.244
+  },
+  "59002": {
+   "text": "Ingestion, inhalation, or exposure to...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59050": {
+   "text": "Adverse effect of medication",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59100": {
+   "text": "Adverse effect of drug abuse",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59150": {
+   "text": "Adverse effect of alcohol",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59160": {
+   "text": "Alcohol poisoning",
+   "k": 5,
+   "how": "tfidf",
+   "c": 0.257
+  },
+  "59200": {
+   "text": "Adverse effects of environment",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59210": {
+   "text": "Adverse effects of secondhand smoke",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59220": {
+   "text": "Adverse effects of terrorism and biot...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59250": {
+   "text": "Adverse effects, other and unspecified",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59300": {
+   "text": "Surgical Complications due to any imp...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59301": {
+   "text": "Due to presence of any implant, inter...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59302": {
+   "text": "Post-operative Medical Complications",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59350": {
+   "text": "Systemic inflammatory response syndrome (SIRS), unspecified",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59352": {
+   "text": "Severe sepsis",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "59354": {
+   "text": "Systemic inflammatory response syndrome due to noninfect process...",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "61000": {
+   "text": "For results of blood glucose tests",
+   "k": 15,
+   "how": "none",
+   "c": 0.105
+  },
+  "61050": {
+   "text": "For results of cholesterol and trigly...",
+   "k": 15,
+   "how": "none",
+   "c": 0.06
+  },
+  "61060": {
+   "text": "For results of test for human immunod...",
+   "k": 15,
+   "how": "none",
+   "c": 0.075
+  },
+  "61100": {
+   "text": "For other findings of blood tests",
+   "k": 15,
+   "how": "none",
+   "c": 0.112
+  },
+  "62000": {
+   "text": "For results of urine tests",
+   "k": 15,
+   "how": "none",
+   "c": 0.065
+  },
+  "63000": {
+   "text": "For cytology findings",
+   "k": 15,
+   "how": "none",
+   "c": 0.09
+  },
+  "64000": {
+   "text": "For radiological findings",
+   "k": 15,
+   "how": "none",
+   "c": 0.077
+  },
+  "65000": {
+   "text": "For results of EKG",
+   "k": 15,
+   "how": "none",
+   "c": 0.06
+  },
+  "66000": {
+   "text": "For results of skin tests",
+   "k": 15,
+   "how": "none",
+   "c": 0.053
+  },
+  "67000": {
+   "text": "For other and unspecified test results",
+   "k": 15,
+   "how": "none",
+   "c": 0.084
+  },
+  "71000": {
+   "text": "Physical examination required for sch...",
+   "k": 15,
+   "how": "none",
+   "c": 0.068
+  },
+  "71001": {
+   "text": "Physical examination required for emp...",
+   "k": 15,
+   "how": "none",
+   "c": 0.068
+  },
+  "71002": {
+   "text": "Executive physical examination",
+   "k": 14,
+   "how": "keyword",
+   "c": 0
+  },
+  "71003": {
+   "text": "Physical examination required for school",
+   "k": 15,
+   "how": "none",
+   "c": 0.082
+  },
+  "71004": {
+   "text": "Physical examination for extracurricu...",
+   "k": 15,
+   "how": "none",
+   "c": 0.089
+  },
+  "71200": {
+   "text": "Driver's license examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "71250": {
+   "text": "Insurance examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "71300": {
+   "text": "Disability examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "71310": {
+   "text": "Worker's Compensation examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "71350": {
+   "text": "Premarital examination",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "71351": {
+   "text": "Premarital blood test",
+   "k": 15,
+   "how": "none",
+   "c": 0.098
+  },
+  "71370": {
+   "text": "Direct admission to hospital",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "71400": {
+   "text": "Other reason for visit required by party",
+   "k": 15,
+   "how": "none",
+   "c": 0.109
+  },
+  "89900": {
+   "text": "Problems, complaints, NEC",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "89910": {
+   "text": "Patient unable to speak English",
+   "k": 11,
+   "how": "tfidf_ask",
+   "c": 0.162
+  },
+  "89930": {
+   "text": "Patient (or spokesperson) refused care",
+   "k": 11,
+   "how": "tfidf_ask",
+   "c": 0.2
+  },
+  "89970": {
+   "text": "Entry of 'none' or 'no complaint'",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "89980": {
+   "text": "Inadequate data base",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "89990": {
+   "text": "Illegible entry",
+   "k": 15,
+   "how": "none",
+   "c": 0
+  }
+ },
+ "ktas": {
+  "right ocular pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.093
+  },
+  "right forearm burn": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.201
+  },
+  "arm pain, Lt": {
+   "k": 15,
+   "how": "none",
+   "c": 0.12
+  },
+  "ascites tapping": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "distension, abd": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "fever": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.25
+  },
+  "With chest discomfort": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.15
+  },
+  "pain, chest": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.206
+  },
+  "LBP - Low back pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.108
+  },
+  "Eczema, Eyelid": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "acute epigastric pain": {
+   "k": 14,
+   "how": "keyword",
+   "c": 0.083
+  },
+  "pain, leg": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "epigastric pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.083
+  },
+  "abd pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "headache": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "설사": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Open Wound": {
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.249
+  },
+  "RUQ pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "Gingival swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.182
+  },
+  "chin pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.099
+  },
+  "Finger Injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.148
+  },
+  "skin rash": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Rt. side motor weakness": {
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.285
+  },
+  "Lt. hip joint pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "face laceration": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.149
+  },
+  "throat pain": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.137
+  },
+  "chest wall pain right": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.185
+  },
+  "pain, arm": {
+   "k": 15,
+   "how": "none",
+   "c": 0.12
+  },
+  "Seizure Like Activity": {
+   "k": 6,
+   "how": "tfidf_ask",
+   "c": 0.203
+  },
+  "post seizure": {
+   "k": 6,
+   "how": "tfidf_ask",
+   "c": 0.247
+  },
+  "vomiting": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "palpitation": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "syncope": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "구토": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "hematochezia": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "injury, finger": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.148
+  },
+  "열상": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "hyperventilation": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "involuntary movt.": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Urticarial rash": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Foreign body sensation in neck": {
+   "k": 15,
+   "how": "none",
+   "c": 0.121
+  },
+  "swelling, facial": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.168
+  },
+  "dyspnea": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "mental change": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "melena": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Abdominal pain (finding)": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.128
+  },
+  "both leg pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "Left leg pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.12
+  },
+  "knee pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.092
+  },
+  "H-Headache": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "needle stick injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.15
+  },
+  "Left chest pain": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.232
+  },
+  "lip laceration": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "ant. chest pain": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.211
+  },
+  "목이 아픔": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "right lower quadrant abdominal pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.112
+  },
+  "right hemiparesis": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "leg pain, Lt.": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "left wrist swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.174
+  },
+  "watery diarrhea": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "chest pain rt": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.211
+  },
+  "V - vomiting": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "HA - Headache": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "both eye pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "leg pain left": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.134
+  },
+  "tooth pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.152
+  },
+  "upper abdominal pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.117
+  },
+  "Edema, Cheek": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "pain, low back": {
+   "k": 15,
+   "how": "none",
+   "c": 0.108
+  },
+  "Low Back Pain, Undetermined": {
+   "k": 15,
+   "how": "none",
+   "c": 0.075
+  },
+  "hematuria": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "pain, back": {
+   "k": 15,
+   "how": "none",
+   "c": 0.127
+  },
+  "both wrist pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.137
+  },
+  "testis pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.089
+  },
+  "right upper abdominal pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.116
+  },
+  "Generalized abdominal pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.101
+  },
+  "pain, abdominal": {
+   "k": 15,
+   "how": "none",
+   "c": 0.117
+  },
+  "Pain, Hip": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "Abd. pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "Elbow Injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.201
+  },
+  "Rt. flank pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.137
+  },
+  "LLQ pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "rt flank pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.137
+  },
+  "occipital area headache": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Lt flank pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.137
+  },
+  "RLQ pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "ocular pain, Lt.": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "Arm Injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.19
+  },
+  "HA": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Blood Pressure, Low": {
+   "k": 15,
+   "how": "none",
+   "c": 0.126
+  },
+  "general weakness": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.241
+  },
+  "fever & chill": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.177
+  },
+  "acute dyspnea": {
+   "k": 14,
+   "how": "keyword",
+   "c": 0
+  },
+  "weakness": {
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.256
+  },
+  "diffuse chest discomfort": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.125
+  },
+  "dizziness": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "D - Diarrhea": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "low Hb": {
+   "k": 11,
+   "how": "tfidf_ask",
+   "c": 0.137
+  },
+  "Suicidal Attempt": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "chest palpitation": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.167
+  },
+  "AVF site bleeding": {
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.291
+  },
+  "acute delirium": {
+   "k": 14,
+   "how": "keyword",
+   "c": 0
+  },
+  "Motor weakness": {
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.256
+  },
+  "Catheter removal": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "hematemesis": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "oliguria": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "both leg  motor weakness": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.237
+  },
+  "Drug Intoxication": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Amnesia": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "limb paresthesia": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "AVF malfunction": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "post neck pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "generalized urticaria": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "left facial numbness": {
+   "k": 15,
+   "how": "none",
+   "c": 0.129
+  },
+  "arm pain, Rt": {
+   "k": 15,
+   "how": "none",
+   "c": 0.12
+  },
+  "erection, penile": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "dysarthria": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "PPROM": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Facial Palsy": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "FB in eye": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "abdomen discomfort": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "턱이 빠진것 같다": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "흉통": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "hand tingling sense": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Dislocation of Jaw": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Foreign body sensation in throat": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.197
+  },
+  "Rt. Chest pain": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.211
+  },
+  "chest wall pain left": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.21
+  },
+  "head trauma": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "F/C-fever/chills": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.177
+  },
+  "blurred vision": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "scalp lac.": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Rt side numbness": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.178
+  },
+  "vaginal bleeding": {
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.264
+  },
+  "Flank pain, Rt.": {
+   "k": 15,
+   "how": "none",
+   "c": 0.137
+  },
+  "low abdominal pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.117
+  },
+  "Ankle Injury": {
+   "k": 15,
+   "how": "none",
+   "c": 0.161
+  },
+  "pain, periumbilical": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "abdominal pain, Rt": {
+   "k": 15,
+   "how": "none",
+   "c": 0.117
+  },
+  "Discomfort, Chest": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.15
+  },
+  "pain, flank": {
+   "k": 15,
+   "how": "none",
+   "c": 0.137
+  },
+  "for A/tapping": {
+   "k": 4,
+   "how": "tfidf_ask",
+   "c": 0.134
+  },
+  "명치 아픔": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "변비가 있다": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "ocular pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "PTx - Pneumothorax": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "lower abdominal pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.095
+  },
+  "left knee swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.128
+  },
+  "sorethroat": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "laceration, chin": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Vaginal Bleeding": {
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.264
+  },
+  "Burn, arm": {
+   "k": 3,
+   "how": "tfidf",
+   "c": 0.283
+  },
+  "dysuria": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Gingival bleeding": {
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.289
+  },
+  "anal bleeding": {
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.291
+  },
+  "swelling, neck": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "FB in pharynx": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "abdomen pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "chest discomfort left": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.182
+  },
+  "Knee Injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.164
+  },
+  "facial injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "eyebrow laceration": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "pain, foot": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.145
+  },
+  "vaginal spotting": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "anxiety": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "속이 거북함": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "myalgia": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "right monoparesis": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Rt abd pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "RLQ abd. pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "ocular pain, Rt.": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "left eyelid laceration": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.122
+  },
+  "Chest pain NOS (finding)": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.189
+  },
+  "Midmenstrual pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.102
+  },
+  "diffuse abdominal pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.087
+  },
+  "Eye Injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.201
+  },
+  "LOC - Loss of consciousness": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "cough": {
+   "k": 13,
+   "how": "tfidf",
+   "c": 0.25
+  },
+  "painful skin lesion": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Leg pain, NOS": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "leg pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "bleeding, knee": {
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.222
+  },
+  "Pain, Ankle": {
+   "k": 12,
+   "how": "tfidf",
+   "c": 0.255
+  },
+  "pain, neck": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "Foreign Body Sense": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.153
+  },
+  "whirling type vertigo": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "rt. side neck pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.116
+  },
+  "arm pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.12
+  },
+  "finger laceration wound": {
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.15
+  },
+  "pain on Knee": {
+   "k": 15,
+   "how": "none",
+   "c": 0.092
+  },
+  "Epigastric discomfort(+)": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "abd. Distension": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "for medication": {
+   "k": 15,
+   "how": "none",
+   "c": 0.092
+  },
+  "Lt hemiparesis": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "left eye pain": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.132
+  },
+  "Rt hemiparesis": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "피부병변": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "VOIDING PAIN": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.167
+  },
+  "상복부": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "LOC": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Pain, Eye": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "left thigh swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.133
+  },
+  "diarrhea": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "소변이 잘 안나옴": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Lower Back Pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.095
+  },
+  "backache": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "left forearm pain": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.151
+  },
+  "both leg cellulitis": {
+   "k": 15,
+   "how": "none",
+   "c": 0.075
+  },
+  "RLQ abdominal pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.117
+  },
+  "left side motor weakness": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.245
+  },
+  "Low abd discomfort": {
+   "k": 15,
+   "how": "none",
+   "c": 0.079
+  },
+  "alcohol smell": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Voiding Failure": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "left motor weakness": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.208
+  },
+  "both eyelid swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.168
+  },
+  "abdominal pain, LUQ": {
+   "k": 15,
+   "how": "none",
+   "c": 0.117
+  },
+  "distended abdomen": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "discomfort, chest": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.15
+  },
+  "right forearm laceration": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "mandibular pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "Toe injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.201
+  },
+  "Convulsion": {
+   "k": 6,
+   "how": "tfidf",
+   "c": 0.306
+  },
+  "otalgia, Rt.": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "otalgia, Lt.": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "nausea": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Pain, Hand": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.12
+  },
+  "Foot Injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.19
+  },
+  "ankle pain": {
+   "k": 12,
+   "how": "tfidf",
+   "c": 0.255
+  },
+  "Toe redness": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "ear pain lt": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "toothache": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Throat Pain": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.137
+  },
+  "facial painful swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.198
+  },
+  "left leg pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.12
+  },
+  "toe pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "left eye swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.146
+  },
+  "wrist pain, Lt": {
+   "k": 15,
+   "how": "none",
+   "c": 0.137
+  },
+  "Lt. side weakness": {
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.285
+  },
+  "finger pain": {
+   "k": 14,
+   "how": "tfidf_ask",
+   "c": 0.13
+  },
+  "hypertension": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Head Injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.187
+  },
+  "shoulder pain, Lt": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "right leg injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.168
+  },
+  "leg swelling, Lt.": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.168
+  },
+  "abdominal pain, periumbilical area": {
+   "k": 15,
+   "how": "none",
+   "c": 0.09
+  },
+  "hip pain Lt.": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "both ocular pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "wrist pain, Rt": {
+   "k": 15,
+   "how": "none",
+   "c": 0.137
+  },
+  "Head pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.127
+  },
+  "leg pain, Rt.": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "Femur Lesion": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Eye Foreign Body": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.179
+  },
+  "Hand Injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.19
+  },
+  "finger lac.": {
+   "k": 14,
+   "how": "tfidf_ask",
+   "c": 0.155
+  },
+  "right shoulder pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.093
+  },
+  "foot swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.173
+  },
+  "Wrist Injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.215
+  },
+  "head injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.187
+  },
+  "elbow painful swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.214
+  },
+  "pain, chest wall, Rt": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.173
+  },
+  "elbow painful swelling lt.": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.214
+  },
+  "right chest pain": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.219
+  },
+  "injury, ankle": {
+   "k": 15,
+   "how": "none",
+   "c": 0.161
+  },
+  "Chin swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.159
+  },
+  "Pain, Αnus": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "burn, face": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.216
+  },
+  "voiding difficulty": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.142
+  },
+  "TMJ pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "shoulder pain, both": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "shoulder pain, Rt": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "pain, chest wall": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.173
+  },
+  "lower chest wall pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.156
+  },
+  "pain, tooth": {
+   "k": 15,
+   "how": "none",
+   "c": 0.152
+  },
+  "Burn, hand": {
+   "k": 3,
+   "how": "tfidf",
+   "c": 0.283
+  },
+  "general ache": {
+   "k": 15,
+   "how": "none",
+   "c": 0.08
+  },
+  "visual disturbance": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "scrotal pain": {
+   "k": 14,
+   "how": "tfidf_ask",
+   "c": 0.133
+  },
+  "foreign body ingestion": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "ocular injury, Lt.": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "lower extremity paraparesis": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "upper back pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.127
+  },
+  "bee sting": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "pelvic pain, Lt": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "right elbow pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.108
+  },
+  "chest discomfort": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.15
+  },
+  "Rt. shoulder pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "Hip joint pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "pain, facial": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "buttock pain": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "wrist laceration": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "both shoulder pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "Injury, Leg": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "COCCYGEAL PAIN": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "tooth pain, Lt": {
+   "k": 15,
+   "how": "none",
+   "c": 0.152
+  },
+  "pain, shoulder": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "for PEG tube change": {
+   "k": 15,
+   "how": "none",
+   "c": 0.066
+  },
+  "Rt.arm weakness": {
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.262
+  },
+  "high BSL": {
+   "k": 15,
+   "how": "none",
+   "c": 0.098
+  },
+  "sezure like motion": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Nasal swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.168
+  },
+  "Sudden hearing loss": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "decreased activity": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "for ascites tapping": {
+   "k": 15,
+   "how": "none",
+   "c": 0.115
+  },
+  "sleeping tendency": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "rt. side weakness": {
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.285
+  },
+  "Retention, Bladder": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Free voiding": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "소변이 적다": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "epistaxis": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "right hip pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.108
+  },
+  "F/C, C/S": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "for L-tube insertion": {
+   "k": 15,
+   "how": "none",
+   "c": 0.062
+  },
+  "hypoglycemic symptom": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Voice changes": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "abnormal lab.": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "anemia w/u": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "DZ - Dizziness": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "forehead laceration": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "light headness": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "altered mentality": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "eye discomfort": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "po medication": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "both hand numbness": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "이상한 행동을 한다": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "finger laceration": {
+   "k": 14,
+   "how": "tfidf_ask",
+   "c": 0.144
+  },
+  "Sexual Abuse of Adult": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "DI, drug intoxication": {
+   "k": 15,
+   "how": "none",
+   "c": 0.082
+  },
+  "bleeding, gingival": {
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.289
+  },
+  "심계항진": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "laceration, scalp": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "nasal injury": {
+   "k": 3,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "Near syncope": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "sexual violence": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "eyelid laceration": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "depression": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "alcohol smelling state, drunken state": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "hallucination": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "erythematous papule": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Suicidal thoughts (finding)": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "right nasal bleeding": {
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.229
+  },
+  "seizure": {
+   "k": 6,
+   "how": "tfidf_ask",
+   "c": 0.247
+  },
+  "Delusional Idea": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "cerebral concussion": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "anterior chest discomfort": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.13
+  },
+  "어지러움": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Confusion state": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "scratch wound": {
+   "k": 14,
+   "how": "tfidf_ask",
+   "c": 0.23
+  },
+  "facial palsy left": {
+   "k": 15,
+   "how": "none",
+   "c": 0.083
+  },
+  "FB in esophagus": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "left side weakness": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.249
+  },
+  "손발이 저림": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "skin defect": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "skin eruption": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Chemical Burn": {
+   "k": 3,
+   "how": "tfidf",
+   "c": 0.291
+  },
+  "Lt. hemiparesis": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Suicidal ideation": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "우울증": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "hemoptysis": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "CT film copy": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Abnormality, Visual Acuity": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "urinary Sx.-symptom": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "for examination": {
+   "k": 15,
+   "how": "none",
+   "c": 0.085
+  },
+  "right side weakness": {
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.269
+  },
+  "desaturation": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "eye trauma": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "post-CPR state": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Discomfort, Throat": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.135
+  },
+  "facial lesion": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "right motor weakness": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.234
+  },
+  "Fever, Unspecified": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.22
+  },
+  "itching": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "copy": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Dental Problem": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "PTBD malfunction": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "mood depression": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "arrest": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "hiccup": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "rigth side weakness": {
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.285
+  },
+  "confuse mentality": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "loss of consciousness": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "left diplopia": {
+   "k": 15,
+   "how": "none",
+   "c": 0.09
+  },
+  "rotatory vertigo": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "drowsy mentality": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "altered mental change": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "hypoglycemic": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Whole body, skin rash": {
+   "k": 15,
+   "how": "none",
+   "c": 0.13
+  },
+  "Urinary frequency": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "C - Coughing": {
+   "k": 13,
+   "how": "keyword",
+   "c": 0
+  },
+  "L side weakness": {
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.285
+  },
+  "PTBD leaukage": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "BST high": {
+   "k": 15,
+   "how": "none",
+   "c": 0.098
+  },
+  "numbness": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "itching sensation": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Aphasia, Motor": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "nasal bleeding": {
+   "k": 7,
+   "how": "tfidf",
+   "c": 0.257
+  },
+  "confused mental status": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "diffuse abdominal discomfort": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Lt. motor weakness": {
+   "k": 1,
+   "how": "tfidf",
+   "c": 0.256
+  },
+  "mental confusion": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "cold": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.217
+  },
+  "confusion mentality": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Difficulty in voiding": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.142
+  },
+  "tachycardia": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "blood tinged sputum": {
+   "k": 15,
+   "how": "none",
+   "c": 0.114
+  },
+  "Numbness, Arm": {
+   "k": 15,
+   "how": "none",
+   "c": 0.137
+  },
+  "Low abd. pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "다리 차가움": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "perm cath. malfunction": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "hand laceration": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "medication": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Hyperkalemia (disorder)": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Drug Allergy": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "For  IV injection": {
+   "k": 15,
+   "how": "none",
+   "c": 0.078
+  },
+  "right lower abdominal pain": {
+   "k": 15,
+   "how": "none",
+   "c": 0.093
+  },
+  "eye pain left eye": {
+   "k": 0,
+   "how": "tfidf_ask",
+   "c": 0.145
+  },
+  "Pain, Abdomen": {
+   "k": 8,
+   "how": "tfidf_ask",
+   "c": 0.139
+  },
+  "oral bleeding": {
+   "k": 7,
+   "how": "tfidf_ask",
+   "c": 0.232
+  },
+  "ocular pain, both": {
+   "k": 15,
+   "how": "none",
+   "c": 0.111
+  },
+  "decerased visual acuity": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "Foreign body in throat": {
+   "k": 13,
+   "how": "tfidf_ask",
+   "c": 0.236
+  },
+  "swelling": {
+   "k": 12,
+   "how": "tfidf_ask",
+   "c": 0.183
+  },
+  "vaginal discharge": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "abdomen distension": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "behavior change": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "G/W-General weakness": {
+   "k": 1,
+   "how": "tfidf_ask",
+   "c": 0.241
+  },
+  "Sensory, Decreased": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  },
+  "orthopnea": {
+   "k": 15,
+   "how": "none",
+   "c": 0
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "script": "validation/train_v2_ktas.py",
+ "approved": "PI, 2026-11-27",
+ "registry": "models/registry/v2_ktas_20261127-102054",
+ "started": "2026-11-27 10:20:54",
+ "finished": "2026-11-27 10:33:47",
+ "runtime_s": 773.2,
+ "seed": 20261127,
+ "device": "CPU (xgboost hist, n_jobs=8)",
+ "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "cpu_count": 20,
+ "versions": {
+  "xgboost": "2.0.0",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1"
+ },
+ "data_sha256": {
+  "ktas": "f631c951178799179d0fbd74fe979464b955ea1b426222bf015b163b8a24beb0",
+  "mimic_demo_triage": "a0418ccaeaf9ac6c1528ce3c68df83f45e391f98819013ee37f6ee864c6fbb76"
+ }
+}

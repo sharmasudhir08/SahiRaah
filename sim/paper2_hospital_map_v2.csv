@@ -1,0 +1,26 @@
+table_name,portal_name,ownership,note
+AIIMS Delhi,AIIMS Main Delhi,,
+Safdarjung Hospital,Safdarjung Hospital,,
+Ram Manohar Lohia Hospital,Ram Manohar Lohia Hospital,,
+Fortis Escorts Heart Institute,"Fortis Escorts Heart Institute, Okhla",,
+Max Super Speciality Saket,Max East/West Block,,0.5 km from the table point; was added twice before
+Apollo Hospital Delhi,"INDRAPRASTHA APOLLO HOSPITAL, SARITA VIHAR",,was attached to Alshifa Hospital
+GTB Hospital,GTB Hospital,,
+Lok Nayak Hospital,Lok Nayak Hospital,,
+Sir Ganga Ram Hospital,Sir Ganga Ram Hospital,,
+BLK-Max Super Speciality,"BLK Hospital, Pusa Road",,
+Sanjay Gandhi Memorial Hospital,Sanjay Gandhi Memorial Hospital,,was attached to RLKC Metro Hospital; table point 7 km off
+Batra Hospital,Batra Hospital,,was attached to Ambedkar Nagar hospital; table point 3 km off
+Rockland Hospital,NEW,private,not in the bed portal; was attached to Nidaan Hospital
+Noida Institute of Medical Sciences,NEW,private,
+Fortis Noida,NEW,private,
+Kailash Hospital Noida,NEW,private,
+Yatharth Hospital Greater Noida,NEW,private,
+Sharda Hospital,NEW,private,was merged into the Yatharth row
+Medanta The Medicity,NEW,private,
+Fortis Memorial Research Institute,NEW,private,
+Artemis Hospital Gurugram,NEW,private,
+Max Hospital Gurugram,NEW,private,
+Civil Hospital Gurugram,NEW,government,
+ESIC Hospital Faridabad,NEW,government,
+Asian Hospital Faridabad,NEW,private,was merged into the ESIC Faridabad row

@@ -1,0 +1,26 @@
+hospital_id,name,city,latitude,longitude,cardiology,neurology,trauma,orthopedics,pulmonology,gynecology,pediatrics,general_medicine,has_icu,total_beds,available_beds,total_icu,available_icu,ventilators_total,ventilators_available,last_updated
+H001,AIIMS Delhi,New Delhi,28.5672,77.21,1,1,1,1,1,1,1,1,1,2478,237,120,3,80,0,2026-09-27 10:00
+H002,Safdarjung Hospital,New Delhi,28.5697,77.2064,1,1,1,1,1,1,1,1,1,2200,255,100,8,60,3,2026-09-27 10:00
+H003,Ram Manohar Lohia Hospital,New Delhi,28.6259,77.214,1,1,1,1,0,1,1,1,1,1050,59,50,2,30,0,2026-09-27 10:00
+H004,Fortis Escorts Heart Institute,New Delhi,28.5665,77.2854,1,0,0,0,0,0,0,1,1,310,30,45,5,25,0,2026-09-27 10:00
+H005,Max Super Speciality Saket,New Delhi,28.5279,77.216,1,1,1,1,1,1,1,1,1,500,52,60,6,35,0,2026-09-27 10:00
+H006,Apollo Hospital Delhi,New Delhi,28.5432,77.2822,1,1,1,1,1,1,1,1,1,695,23,70,1,40,1,2026-09-27 10:00
+H007,GTB Hospital,New Delhi,28.6813,77.3152,0,1,1,1,0,0,0,1,1,1500,104,55,8,25,0,2026-09-27 10:00
+H008,Lok Nayak Hospital,New Delhi,28.6416,77.238,1,1,1,1,1,1,1,1,1,2000,203,70,3,35,5,2026-09-27 10:00
+H009,Sir Ganga Ram Hospital,New Delhi,28.6367,77.19,1,1,0,1,1,1,0,1,1,675,61,65,8,30,3,2026-09-27 10:00
+H010,BLK-Max Super Speciality,New Delhi,28.6398,77.1855,1,1,0,1,1,0,0,1,1,650,33,60,7,28,4,2026-09-27 10:00
+H011,Noida Institute of Medical Sciences,Noida,28.5453,77.391,0,0,1,1,0,0,0,1,1,300,17,20,0,10,0,2026-09-27 10:00
+H012,Fortis Noida,Noida,28.581,77.355,1,0,0,0,0,0,0,1,1,262,29,30,3,18,1,2026-09-27 10:00
+H013,Kailash Hospital Noida,Noida,28.5697,77.326,0,0,0,1,0,1,0,1,1,250,15,15,0,10,0,2026-09-27 10:00
+H014,Yatharth Hospital Greater Noida,Greater Noida,28.4744,77.504,0,0,1,1,0,1,1,1,1,450,34,25,0,15,0,2026-09-27 10:00
+H015,Sharda Hospital,Greater Noida,28.473,77.488,1,1,1,1,1,1,1,1,1,500,39,35,0,20,2,2026-09-27 10:00
+H016,Medanta The Medicity,Gurugram,28.4402,77.0498,1,1,1,1,1,1,1,1,1,1250,145,110,11,55,4,2026-09-27 10:00
+H017,Fortis Memorial Research Institute,Gurugram,28.465,77.085,1,1,0,1,1,0,0,1,1,400,14,45,5,25,3,2026-09-27 10:00
+H018,Artemis Hospital Gurugram,Gurugram,28.436,77.091,1,0,0,1,0,1,0,1,1,400,46,40,0,22,3,2026-09-27 10:00
+H019,Max Hospital Gurugram,Gurugram,28.43,77.048,1,0,0,0,0,0,0,1,1,300,11,30,4,18,1,2026-09-27 10:00
+H020,Civil Hospital Gurugram,Gurugram,28.462,77.027,0,0,1,1,0,0,0,1,1,400,35,20,1,10,0,2026-09-27 10:00
+H021,Sanjay Gandhi Memorial Hospital,New Delhi,28.664,77.152,0,0,0,0,1,0,1,1,1,300,10,15,2,8,0,2026-09-27 10:00
+H022,Batra Hospital,New Delhi,28.539,77.232,1,0,0,1,0,0,0,1,1,375,29,35,0,20,1,2026-09-27 10:00
+H023,Rockland Hospital,New Delhi,28.513,77.227,0,0,0,0,0,0,0,1,1,175,8,15,1,8,1,2026-09-27 10:00
+H024,ESIC Hospital Faridabad,Faridabad,28.426,77.308,0,0,1,1,0,1,1,1,1,510,44,25,2,12,0,2026-09-27 10:00
+H025,Asian Hospital Faridabad,Faridabad,28.416,77.313,1,0,0,0,0,1,0,1,1,300,20,30,2,15,0,2026-09-27 10:00
